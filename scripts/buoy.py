@@ -106,7 +106,7 @@ def main():
             for x in w.get("MetingenLijst") or []:
                 v = (x.get("Meetwaarde") or {}).get("Waarde_Numeriek")
                 t = x.get("Tijdstip")
-                if v is None or t is None or v > 9e8:
+                if v is None or t is None or v >= 9999 or v < 0:  # 99999 / 9999.9 = ontbrekende waarde (RWS)
                     continue
                 pts.append([t[:16], v])
         pts.sort()

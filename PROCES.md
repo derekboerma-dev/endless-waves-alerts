@@ -462,6 +462,24 @@ Keuzes van Derek, in volgorde:
     - De app kijkt daarna elke minuut of `fetched_at` veranderd is (max. 25 min). Het pictogram draait zolang; bij nieuwe data verschijnt "Nieuwe data binnen".
     - "Alleen app verversen" haalt alleen de bestaande data opnieuw op, zonder nieuwe run.
 
+37. **Kritische controle met 2 weken metingen (28 nov).**
+    - **Bug hersteld:** Rijkswaterstaat geeft een ontbrekende meting als 99999 cm / 9999,9 s. Het filter liet die door (grens 9e8), en in het uurgemiddelde werd dat 167 m en 250 m golfhoogte (10 en 23 nov). Daardoor was de gemiddelde fout in de modelscore onzin. Filter nu ≥ 9999; 4 vervuilde uurwaarden uit `state/obs.json` verwijderd.
+    - **Na herstel:**
+      - Modellen en boei lopen gelijk op: correlatie 0,87–0,92 op hetzelfde uur, dus geen tijdverschuiving.
+      - **Kleine golven op de boei (< 0,5 m):** de modellen geven 2–3× zoveel. Dat komt vooral door windzee bij aflandige wind, die 20–30 km uit de kust groter is dan op 6 km.
+      - **Golven van 0,5–1 m:** boei ÷ model is 0,73 (ECMWF), 0,83 (GFS) en 0,99 (EWAM).
+      - **Golven van 1–2 m:** 0,92 (ECMWF), 0,97 (GFS) en 1,15 (EWAM).
+      - **Golven boven 2 m:** ±1,05.
+    - **Windsoort goed (dag 2–3 / 4–6):** GFS 75 % / 69 %, ECMWF 63 % / 57 %, ICON 66 % / 71 %. Dag 0–1 (HARMONIE): 82–85 %.
+    - **EWAM:** veranderde 40 van 652 dagoordelen op dag 0–3 (6 %), altijd strenger: één van ECMWF/GFS goed, EWAM niet. Voorbeeld 22 nov Wijk aan Zee: alleen ECMWF goed, Derek zag kniehoog en niet de moeite waard.
+    - **Zwakke plekken** (voorstellen, nog niet gebouwd):
+      - De boeicorrectie is één factor voor alle hoogtes (ECMWF nu 0,85, de ondergrens). Die is vooral bepaald door kleine golven en maakt grote dagen 10–15 % te klein.
+      - De gewichten gebruiken de relatieve fout. Die wordt gedomineerd door kleine golven, die voor surfen niet tellen.
+      - Dag 7+: boei ÷ model 0,55, dus de modellen geven op lange termijn veel te veel golf bij Wijk aan Zee.
+      - Geen metingen voor de reisspots.
+      - Pas 2 sessies, beide klein.
+      - Surfline-vergelijking maar één keer gedaan (11 nov).
+
 Eerder afgewezen of vervangen: Surfline-achtige rijen met balkjes (vervangen door tegels); varianten C (beste kansen eerst), D (per dag) en E (bollen); een kalender zonder hoogtes; een rode kleur voor slecht; één kaart per regio (te algemeen); een native iOS-app (vereist een Mac/Xcode en €99 per jaar).
 
 ## 5b. Leren van sessies
