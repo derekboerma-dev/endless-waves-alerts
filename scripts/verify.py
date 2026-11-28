@@ -3,7 +3,7 @@
 
 Vergelijkt elke bewaarde voorspelling (data/archive/<dag>.json.gz, de laatste run van die dag) met de metingen
 van Rijkswaterstaat (state/obs.json, uit buoy.py):
-  - golfhoogte op open zee (model Hs) tegen boei IJgeul 1 (Hm0), 6 km uit de kust;
+  - golfhoogte op open zee (model Hs) tegen boei IJgeul 1 (Hm0), 6 km uit de kust; alleen uren met boei >= 0,5 m;
   - wind (snelheid, richting en vooral de soort: offshore / zwak / zijwind / onshore) tegen IJmuiden buitenhaven.
 Per model en per looptijd (dag 0-1, 1-2, 2-4, 4-7, 7+ na de run), alleen daglichturen 06-21 u.
 
@@ -34,6 +34,7 @@ import tzfix  # noqa: E402
 ROOT = A.ROOT
 BUCKETS = [("0-1", 0, 0), ("1-2", 1, 1), ("2-4", 2, 3), ("4-7", 4, 6), ("7+", 7, 99)]
 MIN_HOURS = 36
+HS_MIN = 0.5  # alleen surfbare uren (boei >= 0,5 m); kleine golven domineerden de relatieve fout (28 nov)
 FULL_HOURS = 224
 HIRES_H = A.D.get("hires_wind_hours", 48)
 
@@ -104,7 +105,7 @@ def main():
                 k = (dt.date.fromisoformat(t[:10]) - issue.date()).days
                 b = bucket(k)
                 m = hs.get(t, (None,))[0]
-                if m and o.get("hs") and o["hs"] > 0.2:
+                if m and o.get("hs") and o["hs"] >= HS_MIN:
                     add(lab, b, "hs_rel", abs(m - o["hs"]) / o["hs"])
                     add(lab, b, "hs_ratio", o["hs"] / m)
                 w = hires.get(t) if t < hires_end and hires.get(t, (None,))[0] is not None else wv.get(t)
@@ -148,6 +149,7 @@ def main():
                 raw = min(1.5, max(0.5, avg / max(e, 1e-3)))
                 res["weights"][b][lab] = round(1 + (raw - 1) * min(1.0, ns[lab] / FULL_HOURS), 2)
     (ROOT / "state").mkdir(exist_ok=True)
+    res["hs_min"] = HS_MIN
     (ROOT / "state" / "verify.json").write_text(json.dumps(res, indent=1, ensure_ascii=False))
     for lab, per in sorted(res["models"].items()):
         print(lab, {b: (e["n"], e["hs_err"], e["hs_ratio"], e["ws_err"], e["wind_ok"]) for b, e in per.items()})

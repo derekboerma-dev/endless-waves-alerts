@@ -49,7 +49,7 @@ jobs:
     needs: check
     if: needs.check.outputs.go == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v5
         with:
@@ -61,7 +61,12 @@ jobs:
           python-version: "3.12"
 
       - name: Voorspelling ophalen
-        run: python scripts/fetch.py
+        # Normaal ±9 min. Op 22 nov bleef Open-Meteo hangen tot de job na 30 min werd afgebroken.
+        # Nu: na 13 min afbreken en één keer opnieuw proberen.
+        run: |
+          timeout 780 python scripts/fetch.py && exit 0
+          echo "::warning::ophalen duurde langer dan 13 min of mislukte; tweede poging"
+          timeout 780 python scripts/fetch.py
 
       - name: Metingen Rijkswaterstaat (boei bij de thuisspot)
         continue-on-error: true

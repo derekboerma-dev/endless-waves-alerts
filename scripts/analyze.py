@@ -728,10 +728,16 @@ def parts_and_tide(hourly, data, spot, day):
 BUOY = None
 
 
+BIAS_MIN_OBS = 0.5
+
+
 def buoy_bias(latest):
     """Vergelijk de golfhoogte op open zee (model) met de boei bij de thuisspot en corrigeer het model.
 
-    Per dag en per model: mediaan van boei-Hm0 / model-Hs over de gemeten uren (06-21 u).
+    Per dag en per model: mediaan van boei-Hm0 / model-Hs over de gemeten uren (06-21 u) met minstens
+    BIAS_MIN_OBS (0,5 m) op de boei, minstens 3 uren per dag. Kleine golven tellen niet mee (sinds 28 nov): daar
+    geven de modellen 2-3x te veel (aflandige windzee verder uit de kust) en dat trok de factor omlaag, waardoor
+    surfbare dagen 10-15 % te klein werden.
     Correctie = mediaan van de laatste 14 dagen, pas vanaf 3 dagen, begrensd op 0,85-1,15.
     Alleen voor de thuisspot (de boei ligt 6 km uit de kust); spotomrekening en wind blijven ongemoeid.
     Uitkomst in state/buoy_bias.json en in de app."""
@@ -743,6 +749,9 @@ def buoy_bias(latest):
     b = json.loads(bp.read_text())
     hm = {t: v / 100 for t, v in (b["series"].get("Hm0") or {}).get("data", []) if v and 0 < v < 2000}
     hourly = {t: v for t, v in hm.items() if t.endswith(":00")}
+    op = ROOT / "state" / "obs.json"
+    if op.exists():  # schone uurgemiddelden (buoy.py), ook voor uren buiten de laatste 36 uur
+        hourly.update({t: r["hs"] for t, r in json.loads(op.read_text())["hours"].items() if r.get("hs") is not None})
     st_p = ROOT / "state" / "buoy_bias.json"
     st = json.loads(st_p.read_text()) if st_p.exists() else {"days": {}}
     rd = (latest.get("regions") or {}).get(home["id"]) or {}
@@ -754,10 +763,10 @@ def buoy_bias(latest):
         h = mj["hourly"]
         by_day = {}
         for t, v in zip(h["time"], h["wave_height"]):
-            if v and t in hourly and 6 <= int(t[11:13]) <= 21 and v > 0.2:
+            if v and t in hourly and 6 <= int(t[11:13]) <= 21 and v > 0.2 and hourly[t] >= BIAS_MIN_OBS:
                 by_day.setdefault(t[:10], []).append(hourly[t] / v)
         for day, rs in by_day.items():
-            if len(rs) >= 4:
+            if len(rs) >= 3:
                 rs.sort()
                 st["days"].setdefault(day, {})[lab] = round(rs[len(rs) // 2], 3)
     keep = sorted(st["days"])[-30:]
@@ -767,7 +776,7 @@ def buoy_bias(latest):
         rs = sorted(st["days"][k][lab] for k in keep[-14:] if lab in st["days"][k])
         if len(rs) >= 3:
             fac[lab] = round(min(1.15, max(0.85, rs[len(rs) // 2])), 3)
-    st["factor"], st["n_days"] = fac, len(keep)
+    st["factor"], st["n_days"], st["rule"] = fac, len(keep), f"boei >= {BIAS_MIN_OBS} m"
     st_p.parent.mkdir(exist_ok=True)
     st_p.write_text(json.dumps(st, indent=1))
     # toepassen op de golfhoogtes van de thuisregio (open zee, alle componenten)
