@@ -3,7 +3,8 @@
 
 Vergelijkt elke bewaarde voorspelling (data/archive/<dag>.json.gz, de laatste run van die dag) met de metingen
 van Rijkswaterstaat (state/obs.json, uit buoy.py):
-  - golfhoogte op open zee (model Hs) tegen boei IJgeul 1 (Hm0), 6 km uit de kust; alleen uren met boei >= 0,5 m;
+  - golfhoogte op open zee (model Hs) tegen boei IJgeul 1 (Hm0), 6 km uit de kust; alleen uren met boei >= 0,5 m en golven
+    die niet van het land komen (gemeten richting > 90 graden van de strandrichting);
   - wind (snelheid, richting en vooral de soort: offshore / zwak / zijwind / onshore) tegen IJmuiden buitenhaven.
 Per model en per looptijd (dag 0-1, 1-2, 2-4, 4-7, 7+ na de run), alleen daglichturen 06-21 u.
 
@@ -105,7 +106,8 @@ def main():
                 k = (dt.date.fromisoformat(t[:10]) - issue.date()).days
                 b = bucket(k)
                 m = hs.get(t, (None,))[0]
-                if m and o.get("hs") and o["hs"] >= HS_MIN:
+                from_land = o.get("dir") is not None and A.angdiff(o["dir"], spot.get("facing", 285)) > 90
+                if m and o.get("hs") and o["hs"] >= HS_MIN and not from_land:
                     add(lab, b, "hs_rel", abs(m - o["hs"]) / o["hs"])
                     add(lab, b, "hs_ratio", o["hs"] / m)
                 w = hires.get(t) if t < hires_end and hires.get(t, (None,))[0] is not None else wv.get(t)

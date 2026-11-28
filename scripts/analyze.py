@@ -750,12 +750,17 @@ def buoy_bias(latest):
     hm = {t: v / 100 for t, v in (b["series"].get("Hm0") or {}).get("data", []) if v and 0 < v < 2000}
     hourly = {t: v for t, v in hm.items() if t.endswith(":00")}
     op = ROOT / "state" / "obs.json"
+    spot = home["spots"][0]
+    land = set()
     if op.exists():  # schone uurgemiddelden (buoy.py), ook voor uren buiten de laatste 36 uur
-        hourly.update({t: r["hs"] for t, r in json.loads(op.read_text())["hours"].items() if r.get("hs") is not None})
+        oh = json.loads(op.read_text())["hours"]
+        hourly.update({t: r["hs"] for t, r in oh.items() if r.get("hs") is not None})
+        # golven van het land af (gemeten richting > 90 graden van de strandrichting): het modelpunt verder op zee
+        # ziet dan veel meer aflandige windzee dan de boei; voor surfen telt dat niet (28 nov)
+        land = {t for t, r in oh.items() if r.get("dir") is not None and angdiff(r["dir"], spot.get("facing", 285)) > 90}
     st_p = ROOT / "state" / "buoy_bias.json"
     st = json.loads(st_p.read_text()) if st_p.exists() else {"days": {}}
     rd = (latest.get("regions") or {}).get(home["id"]) or {}
-    spot = home["spots"][0]
     for mm, wm, lab in PAIRS:
         mj = marine_for(rd, spot, mm)
         if not mj or mj.get("error"):
@@ -763,7 +768,7 @@ def buoy_bias(latest):
         h = mj["hourly"]
         by_day = {}
         for t, v in zip(h["time"], h["wave_height"]):
-            if v and t in hourly and 6 <= int(t[11:13]) <= 21 and v > 0.2 and hourly[t] >= BIAS_MIN_OBS:
+            if v and t in hourly and 6 <= int(t[11:13]) <= 21 and v > 0.2 and hourly[t] >= BIAS_MIN_OBS and t not in land:
                 by_day.setdefault(t[:10], []).append(hourly[t] / v)
         for day, rs in by_day.items():
             if len(rs) >= 3:
@@ -776,7 +781,7 @@ def buoy_bias(latest):
         rs = sorted(st["days"][k][lab] for k in keep[-14:] if lab in st["days"][k])
         if len(rs) >= 3:
             fac[lab] = round(min(1.15, max(0.85, rs[len(rs) // 2])), 3)
-    st["factor"], st["n_days"], st["rule"] = fac, len(keep), f"boei >= {BIAS_MIN_OBS} m"
+    st["factor"], st["n_days"], st["rule"] = fac, len(keep), f"boei >= {BIAS_MIN_OBS} m, golven niet van het land"
     st_p.parent.mkdir(exist_ok=True)
     st_p.write_text(json.dumps(st, indent=1))
     # toepassen op de golfhoogtes van de thuisregio (open zee, alle componenten)

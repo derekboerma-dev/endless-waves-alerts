@@ -219,7 +219,7 @@ Graad per uur: 4 voorwaarden goed = **goed**, en **top** als de golf ook krachti
 
 ### Stap 9 – Zelf bijstellen
 
-- **Boei** (alleen Wijk aan Zee): correctie op de golfhoogte op open zee, mediaan van 14 dagen, vanaf 3 dagen, hooguit ±15 %. Sinds 28 nov alleen uren met minstens 0,5 m op de boei.
+- **Boei** (alleen Wijk aan Zee): correctie op de golfhoogte op open zee, mediaan van 14 dagen, vanaf 3 dagen, hooguit ±15 %. Sinds 28 nov alleen uren met minstens 0,5 m op de boei en golven die niet van het land komen.
 - **Modelscore** (`verify.py`, alleen Wijk aan Zee): elke bewaarde voorspelling (`data/archive/`) tegenover de metingen, per model en looptijd (vandaag, morgen, dag 2–3, 4–6, 7+), alleen 06–21 u.
   - Gemeten: afwijking van de golfhoogte op zee (boei) en of de windsoort klopte (offshore / zwak / zijwind / onshore, IJmuiden). In de eerste 48 uur telt de HARMONIE-wind, want daarmee rekent de app dan.
   - Gewicht = gemiddelde fout / eigen fout (0,5–1,5), vanaf 36 uur vergelijking, en pas na 224 uur (±14 dagen) volledig: `1 + (ruw − 1) × uren/224`.
@@ -481,12 +481,16 @@ Keuzes van Derek, in volgorde:
       - Surfline-vergelijking maar één keer gedaan (11 nov).
 
 38. **Correcties alleen op surfbare golven, en een tijdslimiet bij het ophalen (28 nov, n.a.v. punt 37).**
-    - **Boeicorrectie** (`buoy_bias`): alleen uren met minstens 0,5 m op de boei (`BIAS_MIN_OBS`), minstens 3 uren per dag. De gebruikte uurwaarden komen uit `state/obs.json`. De daghistorie is opnieuw berekend uit het archief.
-      - Factor ECMWF 0,85 → 0,94, GFS 0,90 → 1,00, EWAM 0,96 → 1,04.
-      - Surfbare dagen bij Wijk aan Zee en Zandvoort worden daardoor 5–10 % groter dan voorheen.
-    - **Modelscore** (`verify.py`): de golffout alleen over uren met minstens 0,5 m op de boei (`HS_MIN`).
-      - Relatieve fout nu: dag 0–3 22–35 %, dag 4–6 38–48 %, dag 7+ 78–94 %.
-      - Gewichten dag 2–3: ECMWF 0,87, GFS 1,09, EWAM 1,05.
+    - **Welke uren tellen** (boeicorrectie `buoy_bias` én modelscore `verify.py`):
+      - minstens 0,5 m op de boei (`BIAS_MIN_OBS`, `HS_MIN`);
+      - golven die niet van het land komen: gemeten richting op de boei niet meer dan 90° van de strandrichting (285°).
+      - Waarom: bij aflandige wind (25, 27 en 28 nov, golven uit 50–170°) zag het modelpunt op 20–30 km uit de kust 2–3× zoveel windzee als de boei op 6 km. Daardoor zakte de factor naar de ondergrens en werden surfbare dagen te klein.
+    - **Boeicorrectie:** uurwaarden uit `state/obs.json`, minstens 3 uren per dag; de daghistorie is opnieuw berekend uit het archief.
+      - Factor ECMWF 0,85 → 0,955, GFS 0,90 → 1,02, EWAM 0,96 → 1,045.
+      - Surfbare dagen bij Wijk aan Zee en Zandvoort worden daardoor 5–12 % groter dan voorheen.
+    - **Modelscore**, golffout op surfbare uren:
+      - dag 0: 9–11 %; dag 1: 14–20 %; dag 2–3: 17–27 %; dag 4–6: 31–42 %; dag 7+: 74–93 %.
+      - Gewichten dag 2–3: ECMWF 0,87, GFS 1,07, EWAM 1,06.
     - **Ophalen:** `timeout 780` (13 min) en daarna één tweede poging; job-limiet 40 min.
 
 Eerder afgewezen of vervangen: Surfline-achtige rijen met balkjes (vervangen door tegels); varianten C (beste kansen eerst), D (per dag) en E (bollen); een kalender zonder hoogtes; een rode kleur voor slecht; één kaart per regio (te algemeen); een native iOS-app (vereist een Mac/Xcode en €99 per jaar).
