@@ -1,35 +1,8 @@
 {
  "generated": "2026-11-29",
- "fetched_at": "2026-11-29T05:46+00:00",
- "notify": true,
- "new": [
-  {
-   "region": "vendee",
-   "region_name": "Vendée (Bud Bud)",
-   "country": "FR",
-   "mode": "trip",
-   "start": "2026-12-03",
-   "end": "2026-12-06",
-   "days": 4,
-   "lead_days": 4,
-   "tier": "waarschijnlijk",
-   "models_agree_days": 1,
-   "strict_days": 3,
-   "powerful_days": 0,
-   "spots": [
-    "Bud Bud",
-    "La Sauzaie"
-   ],
-   "dates": [
-    "2026-12-03",
-    "2026-12-04",
-    "2026-12-05",
-    "2026-12-06"
-   ],
-   "qualifies": true,
-   "below_threshold": []
-  }
- ],
+ "fetched_at": "2026-11-29T05:56+00:00",
+ "notify": false,
+ "new": [],
  "upgraded": [],
  "cancelled": [],
  "all_runs": [
