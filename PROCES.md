@@ -493,6 +493,8 @@ Keuzes van Derek, in volgorde:
       - Gewichten dag 2–3: ECMWF 0,87, GFS 1,07, EWAM 1,06.
     - **Ophalen:** `timeout 780` (13 min) en daarna één tweede poging; job-limiet 40 min.
 
+39. **Surfline automatisch ophalen: niet mogelijk (29 nov).** Getest via een GitHub-workflow met de openbare kbyg-API (`services.surfline.com/kbyg/spots/forecasts/wave`): alle 16 spots gaven HTTP 403. Surfline weigert verzoeken vanaf servers. Vanuit Claudes omgeving is de site ook niet bereikbaar. De vergelijking kan dus alleen via Chrome op Dereks computer, ingelogd bij Surfline (werkwijze punt 20 / §7a stap 4). Testscript en -workflow weer verwijderd.
+
 Eerder afgewezen of vervangen: Surfline-achtige rijen met balkjes (vervangen door tegels); varianten C (beste kansen eerst), D (per dag) en E (bollen); een kalender zonder hoogtes; een rode kleur voor slecht; één kaart per regio (te algemeen); een native iOS-app (vereist een Mac/Xcode en €99 per jaar).
 
 ## 5b. Leren van sessies
