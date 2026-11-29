@@ -1,8 +1,35 @@
 {
- "generated": "2026-11-28",
- "fetched_at": "2026-11-28T21:00+00:00",
- "notify": false,
- "new": [],
+ "generated": "2026-11-29",
+ "fetched_at": "2026-11-29T05:46+00:00",
+ "notify": true,
+ "new": [
+  {
+   "region": "vendee",
+   "region_name": "Vendée (Bud Bud)",
+   "country": "FR",
+   "mode": "trip",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "days": 4,
+   "lead_days": 4,
+   "tier": "waarschijnlijk",
+   "models_agree_days": 1,
+   "strict_days": 3,
+   "powerful_days": 0,
+   "spots": [
+    "Bud Bud",
+    "La Sauzaie"
+   ],
+   "dates": [
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06"
+   ],
+   "qualifies": true,
+   "below_threshold": []
+  }
+ ],
  "upgraded": [],
  "cancelled": [],
  "all_runs": [
@@ -11,23 +38,24 @@
    "region_name": "Wijk aan Zee & Zandvoort",
    "country": "NL",
    "mode": "home",
-   "start": "2026-12-03",
-   "end": "2026-12-03",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
    "days": 1,
-   "lead_days": 5,
-   "tier": "waarschijnlijk",
-   "models_agree_days": 0,
+   "lead_days": 12,
+   "tier": "kans",
+   "models_agree_days": 1,
    "strict_days": 0,
    "powerful_days": 0,
    "spots": [
+    "Wijk aan Zee",
     "Zandvoort"
    ],
    "dates": [
-    "2026-12-03"
+    "2026-12-11"
    ],
    "qualifies": false,
    "below_threshold": [
-    "begint over 5 dagen (thuisspot: max 3)"
+    "begint over 12 dagen (thuisspot: max 3)"
    ]
   },
   {
@@ -35,22 +63,23 @@
    "region_name": "Vendée (Bud Bud)",
    "country": "FR",
    "mode": "trip",
-   "start": "2026-11-28",
-   "end": "2026-12-01",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
    "days": 4,
-   "lead_days": 0,
-   "tier": "bevestigd",
-   "models_agree_days": 3,
+   "lead_days": 4,
+   "tier": "waarschijnlijk",
+   "models_agree_days": 1,
    "strict_days": 3,
-   "powerful_days": 1,
+   "powerful_days": 0,
    "spots": [
-    "Bud Bud"
+    "Bud Bud",
+    "La Sauzaie"
    ],
    "dates": [
-    "2026-11-28",
-    "2026-11-29",
-    "2026-11-30",
-    "2026-12-01"
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06"
    ],
    "qualifies": true,
    "below_threshold": []
@@ -63,7 +92,7 @@
    "start": "2026-12-03",
    "end": "2026-12-06",
    "days": 4,
-   "lead_days": 5,
+   "lead_days": 4,
    "tier": "waarschijnlijk",
    "models_agree_days": 2,
    "strict_days": 3,
@@ -86,20 +115,19 @@
    "region_name": "Cap Ferret",
    "country": "FR",
    "mode": "trip",
-   "start": "2026-11-28",
+   "start": "2026-11-29",
    "end": "2026-12-04",
-   "days": 7,
+   "days": 6,
    "lead_days": 0,
    "tier": "bevestigd",
-   "models_agree_days": 4,
-   "strict_days": 3,
-   "powerful_days": 5,
+   "models_agree_days": 3,
+   "strict_days": 4,
+   "powerful_days": 4,
    "spots": [
     "Cap Ferret",
     "Le Truc Vert"
    ],
    "dates": [
-    "2026-11-28",
     "2026-11-29",
     "2026-11-30",
     "2026-12-01",
@@ -115,21 +143,20 @@
    "region_name": "Zuidwest-Frankrijk (Hossegor – Guéthary)",
    "country": "FR",
    "mode": "trip",
-   "start": "2026-11-28",
+   "start": "2026-11-29",
    "end": "2026-12-04",
-   "days": 7,
+   "days": 6,
    "lead_days": 0,
    "tier": "bevestigd",
-   "models_agree_days": 5,
-   "strict_days": 3,
-   "powerful_days": 6,
+   "models_agree_days": 3,
+   "strict_days": 5,
+   "powerful_days": 4,
    "spots": [
     "La Gravière (Hossegor)",
     "Lafitenia",
     "Les Cavaliers (Anglet)"
    ],
    "dates": [
-    "2026-11-28",
     "2026-11-29",
     "2026-11-30",
     "2026-12-01",
@@ -145,19 +172,18 @@
    "region_name": "Peniche",
    "country": "PT",
    "mode": "trip",
-   "start": "2026-11-28",
+   "start": "2026-11-29",
    "end": "2026-12-03",
-   "days": 6,
+   "days": 5,
    "lead_days": 0,
    "tier": "bevestigd",
-   "models_agree_days": 5,
-   "strict_days": 4,
-   "powerful_days": 2,
+   "models_agree_days": 4,
+   "strict_days": 2,
+   "powerful_days": 1,
    "spots": [
     "Lagide"
    ],
    "dates": [
-    "2026-11-28",
     "2026-11-29",
     "2026-11-30",
     "2026-12-01",
@@ -173,21 +199,21 @@
    "country": "PT",
    "mode": "trip",
    "start": "2026-12-01",
-   "end": "2026-12-04",
-   "days": 4,
-   "lead_days": 3,
+   "end": "2026-12-03",
+   "days": 3,
+   "lead_days": 2,
    "tier": "bevestigd",
    "models_agree_days": 0,
-   "strict_days": 2,
+   "strict_days": 1,
    "powerful_days": 0,
    "spots": [
+    "Beliche",
     "Tonel"
    ],
    "dates": [
     "2026-12-01",
     "2026-12-02",
-    "2026-12-03",
-    "2026-12-04"
+    "2026-12-03"
    ],
    "qualifies": false,
    "below_threshold": [

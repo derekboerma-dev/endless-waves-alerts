@@ -5,9 +5,9 @@
    "region_name": "Zuidwest-Frankrijk (Hossegor – Guéthary)",
    "country": "FR",
    "mode": "trip",
-   "start": "2026-11-28",
+   "start": "2026-11-29",
    "end": "2026-12-04",
-   "days": 7,
+   "days": 6,
    "lead_days": 5,
    "tier": "waarschijnlijk",
    "models_agree_days": 2,
@@ -19,7 +19,6 @@
     "Les Cavaliers (Anglet)"
    ],
    "dates": [
-    "2026-11-28",
     "2026-11-29",
     "2026-11-30",
     "2026-12-01",
@@ -37,9 +36,9 @@
    "region_name": "Cap Ferret",
    "country": "FR",
    "mode": "trip",
-   "start": "2026-11-28",
+   "start": "2026-11-29",
    "end": "2026-12-04",
-   "days": 7,
+   "days": 6,
    "lead_days": 4,
    "tier": "waarschijnlijk",
    "models_agree_days": 1,
@@ -50,7 +49,6 @@
     "Le Truc Vert"
    ],
    "dates": [
-    "2026-11-28",
     "2026-11-29",
     "2026-11-30",
     "2026-12-01",
@@ -96,9 +94,9 @@
    "region_name": "Peniche",
    "country": "PT",
    "mode": "trip",
-   "start": "2026-11-28",
+   "start": "2026-11-29",
    "end": "2026-12-03",
-   "days": 6,
+   "days": 5,
    "lead_days": 1,
    "tier": "bevestigd",
    "models_agree_days": 2,
@@ -108,7 +106,6 @@
     "Lagide"
    ],
    "dates": [
-    "2026-11-28",
     "2026-11-29",
     "2026-11-30",
     "2026-12-01",
@@ -146,6 +143,34 @@
    "qualifies": true,
    "below_threshold": [],
    "first_alert": "2026-11-28",
+   "last_tier": "waarschijnlijk"
+  },
+  {
+   "region": "vendee",
+   "region_name": "Vendée (Bud Bud)",
+   "country": "FR",
+   "mode": "trip",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "days": 4,
+   "lead_days": 4,
+   "tier": "waarschijnlijk",
+   "models_agree_days": 1,
+   "strict_days": 3,
+   "powerful_days": 0,
+   "spots": [
+    "Bud Bud",
+    "La Sauzaie"
+   ],
+   "dates": [
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06"
+   ],
+   "qualifies": true,
+   "below_threshold": [],
+   "first_alert": "2026-11-29",
    "last_tier": "waarschijnlijk"
   }
  ]
