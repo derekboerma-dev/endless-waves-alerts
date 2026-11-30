@@ -1,66 +1,9 @@
 {
  "generated": "2026-11-30",
- "fetched_at": "2026-11-30T06:14+00:00",
- "notify": true,
+ "fetched_at": "2026-11-30T13:18+00:00",
+ "notify": false,
  "new": [],
- "upgraded": [
-  {
-   "region": "vendee",
-   "region_name": "Vendée (Bud Bud)",
-   "country": "FR",
-   "mode": "trip",
-   "start": "2026-12-02",
-   "end": "2026-12-07",
-   "days": 6,
-   "lead_days": 2,
-   "tier": "bevestigd",
-   "models_agree_days": 2,
-   "strict_days": 3,
-   "powerful_days": 0,
-   "spots": [
-    "Bud Bud",
-    "La Sauzaie"
-   ],
-   "dates": [
-    "2026-12-02",
-    "2026-12-03",
-    "2026-12-04",
-    "2026-12-05",
-    "2026-12-06",
-    "2026-12-07"
-   ],
-   "qualifies": true,
-   "below_threshold": [],
-   "previous_tier": "waarschijnlijk"
-  },
-  {
-   "region": "crozon",
-   "region_name": "Crozon (Lostmarc'h)",
-   "country": "FR",
-   "mode": "trip",
-   "start": "2026-12-03",
-   "end": "2026-12-06",
-   "days": 4,
-   "lead_days": 3,
-   "tier": "bevestigd",
-   "models_agree_days": 2,
-   "strict_days": 2,
-   "powerful_days": 1,
-   "spots": [
-    "La Palue",
-    "Lostmarc'h"
-   ],
-   "dates": [
-    "2026-12-03",
-    "2026-12-04",
-    "2026-12-05",
-    "2026-12-06"
-   ],
-   "qualifies": true,
-   "below_threshold": [],
-   "previous_tier": "waarschijnlijk"
-  }
- ],
+ "upgraded": [],
  "cancelled": [],
  "all_runs": [
   {
@@ -68,11 +11,11 @@
    "region_name": "Vendée (Bud Bud)",
    "country": "FR",
    "mode": "trip",
-   "start": "2026-12-02",
+   "start": "2026-12-04",
    "end": "2026-12-07",
-   "days": 6,
-   "lead_days": 2,
-   "tier": "bevestigd",
+   "days": 4,
+   "lead_days": 4,
+   "tier": "waarschijnlijk",
    "models_agree_days": 2,
    "strict_days": 3,
    "powerful_days": 0,
@@ -81,8 +24,6 @@
     "La Sauzaie"
    ],
    "dates": [
-    "2026-12-02",
-    "2026-12-03",
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
@@ -97,12 +38,12 @@
    "country": "FR",
    "mode": "trip",
    "start": "2026-12-03",
-   "end": "2026-12-06",
-   "days": 4,
+   "end": "2026-12-07",
+   "days": 5,
    "lead_days": 3,
    "tier": "bevestigd",
    "models_agree_days": 2,
-   "strict_days": 2,
+   "strict_days": 3,
    "powerful_days": 1,
    "spots": [
     "La Palue",
@@ -112,7 +53,8 @@
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-07"
    ],
    "qualifies": true,
    "below_threshold": []
@@ -127,9 +69,9 @@
    "days": 8,
    "lead_days": 0,
    "tier": "bevestigd",
-   "models_agree_days": 5,
+   "models_agree_days": 6,
    "strict_days": 5,
-   "powerful_days": 3,
+   "powerful_days": 4,
    "spots": [
     "Cap Ferret",
     "Le Truc Vert"
@@ -157,7 +99,7 @@
    "days": 5,
    "lead_days": 0,
    "tier": "bevestigd",
-   "models_agree_days": 3,
+   "models_agree_days": 4,
    "strict_days": 4,
    "powerful_days": 3,
    "spots": [
@@ -185,7 +127,7 @@
    "days": 4,
    "lead_days": 0,
    "tier": "bevestigd",
-   "models_agree_days": 3,
+   "models_agree_days": 2,
    "strict_days": 3,
    "powerful_days": 0,
    "spots": [
@@ -211,7 +153,7 @@
    "lead_days": 1,
    "tier": "bevestigd",
    "models_agree_days": 1,
-   "strict_days": 2,
+   "strict_days": 3,
    "powerful_days": 0,
    "spots": [
     "Beliche",
