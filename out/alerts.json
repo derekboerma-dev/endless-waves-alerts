@@ -1,11 +1,36 @@
 {
  "generated": "2026-12-02",
- "fetched_at": "2026-12-02T06:14+00:00",
+ "fetched_at": "2026-12-02T13:15+00:00",
  "notify": false,
  "new": [],
  "upgraded": [],
  "cancelled": [],
  "all_runs": [
+  {
+   "region": "wijkaanzee",
+   "region_name": "Wijk aan Zee & Zandvoort",
+   "country": "NL",
+   "mode": "home",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "days": 1,
+   "lead_days": 9,
+   "tier": "kans",
+   "models_agree_days": 1,
+   "strict_days": 1,
+   "powerful_days": 0,
+   "spots": [
+    "Wijk aan Zee",
+    "Zandvoort"
+   ],
+   "dates": [
+    "2026-12-11"
+   ],
+   "qualifies": false,
+   "below_threshold": [
+    "begint over 9 dagen (thuisspot: max 3)"
+   ]
+  },
   {
    "region": "vendee",
    "region_name": "Vendée (Bud Bud)",
@@ -39,21 +64,19 @@
    "region_name": "Crozon (Lostmarc'h)",
    "country": "FR",
    "mode": "trip",
-   "start": "2026-12-03",
+   "start": "2026-12-05",
    "end": "2026-12-07",
-   "days": 5,
-   "lead_days": 1,
+   "days": 3,
+   "lead_days": 3,
    "tier": "bevestigd",
-   "models_agree_days": 3,
+   "models_agree_days": 2,
    "strict_days": 2,
-   "powerful_days": 1,
+   "powerful_days": 0,
    "spots": [
     "La Palue",
     "Lostmarc'h"
    ],
    "dates": [
-    "2026-12-03",
-    "2026-12-04",
     "2026-12-05",
     "2026-12-06",
     "2026-12-07"
@@ -71,7 +94,7 @@
    "days": 6,
    "lead_days": 0,
    "tier": "bevestigd",
-   "models_agree_days": 6,
+   "models_agree_days": 5,
    "strict_days": 3,
    "powerful_days": 2,
    "spots": [
@@ -152,7 +175,7 @@
    "lead_days": 0,
    "tier": "bevestigd",
    "models_agree_days": 5,
-   "strict_days": 5,
+   "strict_days": 6,
    "powerful_days": 0,
    "spots": [
     "Beliche",
