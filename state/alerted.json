@@ -62,9 +62,9 @@
    "region_name": "Peniche",
    "country": "PT",
    "mode": "trip",
-   "start": "2026-12-02",
+   "start": "2026-12-03",
    "end": "2026-12-06",
-   "days": 5,
+   "days": 4,
    "lead_days": 1,
    "tier": "bevestigd",
    "models_agree_days": 2,
@@ -74,7 +74,6 @@
     "Lagide"
    ],
    "dates": [
-    "2026-12-02",
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
@@ -118,8 +117,8 @@
    "country": "FR",
    "mode": "trip",
    "start": "2026-12-03",
-   "end": "2026-12-07",
-   "days": 5,
+   "end": "2026-12-06",
+   "days": 4,
    "lead_days": 4,
    "tier": "waarschijnlijk",
    "models_agree_days": 1,
@@ -133,8 +132,7 @@
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
-    "2026-12-06",
-    "2026-12-07"
+    "2026-12-06"
    ],
    "qualifies": true,
    "below_threshold": [],
@@ -175,8 +173,8 @@
    "country": "FR",
    "mode": "trip",
    "start": "2026-12-09",
-   "end": "2026-12-10",
-   "days": 2,
+   "end": "2026-12-11",
+   "days": 3,
    "lead_days": 6,
    "tier": "waarschijnlijk",
    "models_agree_days": 0,
@@ -188,7 +186,8 @@
    ],
    "dates": [
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "qualifies": true,
    "below_threshold": [],
@@ -227,8 +226,8 @@
    "country": "FR",
    "mode": "trip",
    "start": "2026-12-09",
-   "end": "2026-12-15",
-   "days": 7,
+   "end": "2026-12-11",
+   "days": 3,
    "lead_days": 6,
    "tier": "waarschijnlijk",
    "models_agree_days": 5,
@@ -241,11 +240,34 @@
    "dates": [
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15"
+    "2026-12-11"
+   ],
+   "qualifies": true,
+   "below_threshold": [],
+   "first_alert": "2026-12-03",
+   "last_tier": "waarschijnlijk"
+  },
+  {
+   "region": "sagres",
+   "region_name": "Sagres",
+   "country": "PT",
+   "mode": "trip",
+   "start": "2026-12-09",
+   "end": "2026-12-11",
+   "days": 3,
+   "lead_days": 6,
+   "tier": "waarschijnlijk",
+   "models_agree_days": 3,
+   "strict_days": 3,
+   "powerful_days": 0,
+   "spots": [
+    "Beliche",
+    "Tonel"
+   ],
+   "dates": [
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11"
    ],
    "qualifies": true,
    "below_threshold": [],

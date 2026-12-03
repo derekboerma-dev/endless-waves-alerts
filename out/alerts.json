@@ -1,81 +1,29 @@
 {
  "generated": "2026-12-03",
- "fetched_at": "2026-12-03T06:14+00:00",
+ "fetched_at": "2026-12-03T13:15+00:00",
  "notify": true,
  "new": [
   {
-   "region": "vendee",
-   "region_name": "Vendée (Bud Bud)",
-   "country": "FR",
+   "region": "sagres",
+   "region_name": "Sagres",
+   "country": "PT",
    "mode": "trip",
    "start": "2026-12-09",
-   "end": "2026-12-10",
-   "days": 2,
+   "end": "2026-12-11",
+   "days": 3,
    "lead_days": 6,
    "tier": "waarschijnlijk",
-   "models_agree_days": 0,
-   "strict_days": 1,
-   "powerful_days": 0,
-   "spots": [
-    "Bud Bud",
-    "La Sauzaie"
-   ],
-   "dates": [
-    "2026-12-09",
-    "2026-12-10"
-   ],
-   "qualifies": true,
-   "below_threshold": []
-  },
-  {
-   "region": "crozon",
-   "region_name": "Crozon (Lostmarc'h)",
-   "country": "FR",
-   "mode": "trip",
-   "start": "2026-12-09",
-   "end": "2026-12-10",
-   "days": 2,
-   "lead_days": 6,
-   "tier": "waarschijnlijk",
-   "models_agree_days": 0,
-   "strict_days": 1,
-   "powerful_days": 0,
-   "spots": [
-    "La Palue",
-    "Lostmarc'h"
-   ],
-   "dates": [
-    "2026-12-09",
-    "2026-12-10"
-   ],
-   "qualifies": true,
-   "below_threshold": []
-  },
-  {
-   "region": "capferret",
-   "region_name": "Cap Ferret",
-   "country": "FR",
-   "mode": "trip",
-   "start": "2026-12-09",
-   "end": "2026-12-15",
-   "days": 7,
-   "lead_days": 6,
-   "tier": "waarschijnlijk",
-   "models_agree_days": 5,
+   "models_agree_days": 3,
    "strict_days": 3,
-   "powerful_days": 3,
+   "powerful_days": 0,
    "spots": [
-    "Cap Ferret",
-    "Le Truc Vert"
+    "Beliche",
+    "Tonel"
    ],
    "dates": [
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15"
+    "2026-12-11"
    ],
    "qualifies": true,
    "below_threshold": []
@@ -90,8 +38,8 @@
    "country": "FR",
    "mode": "trip",
    "start": "2026-12-03",
-   "end": "2026-12-07",
-   "days": 5,
+   "end": "2026-12-06",
+   "days": 4,
    "lead_days": 0,
    "tier": "bevestigd",
    "models_agree_days": 4,
@@ -105,8 +53,7 @@
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
-    "2026-12-06",
-    "2026-12-07"
+    "2026-12-06"
    ],
    "qualifies": true,
    "below_threshold": []
@@ -117,12 +64,12 @@
    "country": "FR",
    "mode": "trip",
    "start": "2026-12-09",
-   "end": "2026-12-10",
-   "days": 2,
+   "end": "2026-12-11",
+   "days": 3,
    "lead_days": 6,
    "tier": "waarschijnlijk",
-   "models_agree_days": 0,
-   "strict_days": 1,
+   "models_agree_days": 2,
+   "strict_days": 3,
    "powerful_days": 0,
    "spots": [
     "Bud Bud",
@@ -130,7 +77,8 @@
    ],
    "dates": [
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "qualifies": true,
    "below_threshold": []
@@ -145,7 +93,7 @@
    "days": 3,
    "lead_days": 2,
    "tier": "bevestigd",
-   "models_agree_days": 2,
+   "models_agree_days": 1,
    "strict_days": 2,
    "powerful_days": 1,
    "spots": [
@@ -170,9 +118,9 @@
    "days": 2,
    "lead_days": 6,
    "tier": "waarschijnlijk",
-   "models_agree_days": 0,
+   "models_agree_days": 1,
    "strict_days": 1,
-   "powerful_days": 0,
+   "powerful_days": 1,
    "spots": [
     "La Palue",
     "Lostmarc'h"
@@ -194,9 +142,9 @@
    "days": 5,
    "lead_days": 0,
    "tier": "bevestigd",
-   "models_agree_days": 3,
+   "models_agree_days": 4,
    "strict_days": 2,
-   "powerful_days": 0,
+   "powerful_days": 1,
    "spots": [
     "Cap Ferret",
     "Le Truc Vert"
@@ -217,13 +165,13 @@
    "country": "FR",
    "mode": "trip",
    "start": "2026-12-09",
-   "end": "2026-12-15",
-   "days": 7,
+   "end": "2026-12-11",
+   "days": 3,
    "lead_days": 6,
    "tier": "waarschijnlijk",
-   "models_agree_days": 5,
-   "strict_days": 3,
-   "powerful_days": 3,
+   "models_agree_days": 2,
+   "strict_days": 1,
+   "powerful_days": 1,
    "spots": [
     "Cap Ferret",
     "Le Truc Vert"
@@ -231,11 +179,7 @@
    "dates": [
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15"
+    "2026-12-11"
    ],
    "qualifies": true,
    "below_threshold": []
@@ -250,7 +194,7 @@
    "days": 4,
    "lead_days": 0,
    "tier": "bevestigd",
-   "models_agree_days": 1,
+   "models_agree_days": 2,
    "strict_days": 3,
    "powerful_days": 0,
    "spots": [
@@ -262,10 +206,8 @@
     "2026-12-05",
     "2026-12-06"
    ],
-   "qualifies": false,
-   "below_threshold": [
-    "modellen eens op 1 van minimaal 2 dagen"
-   ]
+   "qualifies": true,
+   "below_threshold": []
   },
   {
    "region": "sagres",
@@ -289,6 +231,31 @@
     "2026-12-04",
     "2026-12-05",
     "2026-12-06"
+   ],
+   "qualifies": true,
+   "below_threshold": []
+  },
+  {
+   "region": "sagres",
+   "region_name": "Sagres",
+   "country": "PT",
+   "mode": "trip",
+   "start": "2026-12-09",
+   "end": "2026-12-11",
+   "days": 3,
+   "lead_days": 6,
+   "tier": "waarschijnlijk",
+   "models_agree_days": 3,
+   "strict_days": 3,
+   "powerful_days": 0,
+   "spots": [
+    "Beliche",
+    "Tonel"
+   ],
+   "dates": [
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11"
    ],
    "qualifies": true,
    "below_threshold": []
