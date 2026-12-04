@@ -1,29 +1,57 @@
 {
- "generated": "2026-12-03",
- "fetched_at": "2026-12-03T13:15+00:00",
+ "generated": "2026-12-04",
+ "fetched_at": "2026-12-04T06:14+00:00",
  "notify": true,
  "new": [
   {
-   "region": "sagres",
-   "region_name": "Sagres",
-   "country": "PT",
+   "region": "capferret",
+   "region_name": "Cap Ferret",
+   "country": "FR",
    "mode": "trip",
-   "start": "2026-12-09",
-   "end": "2026-12-11",
-   "days": 3,
-   "lead_days": 6,
-   "tier": "waarschijnlijk",
-   "models_agree_days": 3,
-   "strict_days": 3,
-   "powerful_days": 0,
+   "start": "2026-12-14",
+   "end": "2026-12-18",
+   "days": 5,
+   "lead_days": 10,
+   "tier": "kans",
+   "models_agree_days": 5,
+   "strict_days": 4,
+   "powerful_days": 5,
    "spots": [
-    "Beliche",
-    "Tonel"
+    "Cap Ferret",
+    "Le Truc Vert"
    ],
    "dates": [
-    "2026-12-09",
-    "2026-12-10",
-    "2026-12-11"
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "qualifies": true,
+   "below_threshold": []
+  },
+  {
+   "region": "biarritz",
+   "region_name": "Zuidwest-Frankrijk (Hossegor – Guéthary)",
+   "country": "FR",
+   "mode": "trip",
+   "start": "2026-12-04",
+   "end": "2026-12-06",
+   "days": 3,
+   "lead_days": 0,
+   "tier": "bevestigd",
+   "models_agree_days": 2,
+   "strict_days": 3,
+   "powerful_days": 2,
+   "spots": [
+    "La Gravière (Hossegor)",
+    "Lafitenia",
+    "Les Cavaliers (Anglet)"
+   ],
+   "dates": [
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06"
    ],
    "qualifies": true,
    "below_threshold": []
@@ -37,20 +65,19 @@
    "region_name": "Vendée (Bud Bud)",
    "country": "FR",
    "mode": "trip",
-   "start": "2026-12-03",
+   "start": "2026-12-04",
    "end": "2026-12-06",
-   "days": 4,
+   "days": 3,
    "lead_days": 0,
    "tier": "bevestigd",
-   "models_agree_days": 4,
+   "models_agree_days": 3,
    "strict_days": 2,
-   "powerful_days": 0,
+   "powerful_days": 1,
    "spots": [
     "Bud Bud",
     "La Sauzaie"
    ],
    "dates": [
-    "2026-12-03",
     "2026-12-04",
     "2026-12-05",
     "2026-12-06"
@@ -63,20 +90,19 @@
    "region_name": "Vendée (Bud Bud)",
    "country": "FR",
    "mode": "trip",
-   "start": "2026-12-09",
+   "start": "2026-12-10",
    "end": "2026-12-11",
-   "days": 3,
+   "days": 2,
    "lead_days": 6,
    "tier": "waarschijnlijk",
-   "models_agree_days": 2,
-   "strict_days": 3,
+   "models_agree_days": 1,
+   "strict_days": 1,
    "powerful_days": 0,
    "spots": [
     "Bud Bud",
     "La Sauzaie"
    ],
    "dates": [
-    "2026-12-09",
     "2026-12-10",
     "2026-12-11"
    ],
@@ -88,19 +114,20 @@
    "region_name": "Crozon (Lostmarc'h)",
    "country": "FR",
    "mode": "trip",
-   "start": "2026-12-05",
+   "start": "2026-12-04",
    "end": "2026-12-07",
-   "days": 3,
-   "lead_days": 2,
+   "days": 4,
+   "lead_days": 0,
    "tier": "bevestigd",
-   "models_agree_days": 1,
+   "models_agree_days": 2,
    "strict_days": 2,
-   "powerful_days": 1,
+   "powerful_days": 0,
    "spots": [
     "La Palue",
     "Lostmarc'h"
    ],
    "dates": [
+    "2026-12-04",
     "2026-12-05",
     "2026-12-06",
     "2026-12-07"
@@ -116,7 +143,7 @@
    "start": "2026-12-09",
    "end": "2026-12-10",
    "days": 2,
-   "lead_days": 6,
+   "lead_days": 5,
    "tier": "waarschijnlijk",
    "models_agree_days": 1,
    "strict_days": 1,
@@ -137,20 +164,19 @@
    "region_name": "Cap Ferret",
    "country": "FR",
    "mode": "trip",
-   "start": "2026-12-03",
+   "start": "2026-12-04",
    "end": "2026-12-07",
-   "days": 5,
+   "days": 4,
    "lead_days": 0,
    "tier": "bevestigd",
-   "models_agree_days": 4,
-   "strict_days": 2,
-   "powerful_days": 1,
+   "models_agree_days": 3,
+   "strict_days": 3,
+   "powerful_days": 2,
    "spots": [
     "Cap Ferret",
     "Le Truc Vert"
    ],
    "dates": [
-    "2026-12-03",
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
@@ -167,9 +193,9 @@
    "start": "2026-12-09",
    "end": "2026-12-11",
    "days": 3,
-   "lead_days": 6,
+   "lead_days": 5,
    "tier": "waarschijnlijk",
-   "models_agree_days": 2,
+   "models_agree_days": 1,
    "strict_days": 1,
    "powerful_days": 1,
    "spots": [
@@ -185,23 +211,75 @@
    "below_threshold": []
   },
   {
-   "region": "peniche",
-   "region_name": "Peniche",
-   "country": "PT",
+   "region": "capferret",
+   "region_name": "Cap Ferret",
+   "country": "FR",
    "mode": "trip",
-   "start": "2026-12-03",
+   "start": "2026-12-14",
+   "end": "2026-12-18",
+   "days": 5,
+   "lead_days": 10,
+   "tier": "kans",
+   "models_agree_days": 5,
+   "strict_days": 4,
+   "powerful_days": 5,
+   "spots": [
+    "Cap Ferret",
+    "Le Truc Vert"
+   ],
+   "dates": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "qualifies": true,
+   "below_threshold": []
+  },
+  {
+   "region": "biarritz",
+   "region_name": "Zuidwest-Frankrijk (Hossegor – Guéthary)",
+   "country": "FR",
+   "mode": "trip",
+   "start": "2026-12-04",
    "end": "2026-12-06",
-   "days": 4,
+   "days": 3,
    "lead_days": 0,
    "tier": "bevestigd",
    "models_agree_days": 2,
    "strict_days": 3,
+   "powerful_days": 2,
+   "spots": [
+    "La Gravière (Hossegor)",
+    "Lafitenia",
+    "Les Cavaliers (Anglet)"
+   ],
+   "dates": [
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06"
+   ],
+   "qualifies": true,
+   "below_threshold": []
+  },
+  {
+   "region": "peniche",
+   "region_name": "Peniche",
+   "country": "PT",
+   "mode": "trip",
+   "start": "2026-12-04",
+   "end": "2026-12-06",
+   "days": 3,
+   "lead_days": 0,
+   "tier": "bevestigd",
+   "models_agree_days": 2,
+   "strict_days": 2,
    "powerful_days": 0,
    "spots": [
     "Lagide"
    ],
    "dates": [
-    "2026-12-03",
     "2026-12-04",
     "2026-12-05",
     "2026-12-06"
@@ -214,12 +292,12 @@
    "region_name": "Sagres",
    "country": "PT",
    "mode": "trip",
-   "start": "2026-12-03",
+   "start": "2026-12-04",
    "end": "2026-12-06",
-   "days": 4,
+   "days": 3,
    "lead_days": 0,
    "tier": "bevestigd",
-   "models_agree_days": 4,
+   "models_agree_days": 2,
    "strict_days": 3,
    "powerful_days": 0,
    "spots": [
@@ -227,7 +305,6 @@
     "Tonel"
    ],
    "dates": [
-    "2026-12-03",
     "2026-12-04",
     "2026-12-05",
     "2026-12-06"
@@ -243,13 +320,12 @@
    "start": "2026-12-09",
    "end": "2026-12-11",
    "days": 3,
-   "lead_days": 6,
+   "lead_days": 5,
    "tier": "waarschijnlijk",
    "models_agree_days": 3,
    "strict_days": 3,
    "powerful_days": 0,
    "spots": [
-    "Beliche",
     "Tonel"
    ],
    "dates": [
