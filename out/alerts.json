@@ -1,8 +1,89 @@
 {
  "generated": "2026-12-05",
- "fetched_at": "2026-12-05T06:14+00:00",
+ "fetched_at": "2026-12-05T13:14+00:00",
  "notify": true,
  "new": [
+  {
+   "region": "vendee",
+   "region_name": "Vendée (Bud Bud)",
+   "country": "FR",
+   "mode": "trip",
+   "start": "2026-12-16",
+   "end": "2026-12-18",
+   "days": 3,
+   "lead_days": 11,
+   "tier": "kans",
+   "models_agree_days": 3,
+   "strict_days": 3,
+   "powerful_days": 3,
+   "spots": [
+    "Bud Bud",
+    "La Sauzaie"
+   ],
+   "dates": [
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "qualifies": true,
+   "below_threshold": []
+  },
+  {
+   "region": "capferret",
+   "region_name": "Cap Ferret",
+   "country": "FR",
+   "mode": "trip",
+   "start": "2026-12-16",
+   "end": "2026-12-18",
+   "days": 3,
+   "lead_days": 11,
+   "tier": "kans",
+   "models_agree_days": 3,
+   "strict_days": 3,
+   "powerful_days": 3,
+   "spots": [
+    "Cap Ferret",
+    "Le Truc Vert"
+   ],
+   "dates": [
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "qualifies": true,
+   "below_threshold": []
+  }
+ ],
+ "upgraded": [],
+ "cancelled": [
+  {
+   "region": "crozon",
+   "region_name": "Crozon (Lostmarc'h)",
+   "country": "FR",
+   "mode": "trip",
+   "start": "2026-12-09",
+   "end": "2026-12-11",
+   "days": 3,
+   "lead_days": 6,
+   "tier": "waarschijnlijk",
+   "models_agree_days": 0,
+   "strict_days": 1,
+   "powerful_days": 0,
+   "spots": [
+    "La Palue",
+    "Lostmarc'h"
+   ],
+   "dates": [
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11"
+   ],
+   "qualifies": true,
+   "below_threshold": [],
+   "first_alert": "2026-12-03",
+   "last_tier": "waarschijnlijk",
+   "cancelled": "2026-12-05"
+  },
   {
    "region": "capferret",
    "region_name": "Cap Ferret",
@@ -26,11 +107,12 @@
     "2026-12-16"
    ],
    "qualifies": true,
-   "below_threshold": []
+   "below_threshold": [],
+   "first_alert": "2026-12-05",
+   "last_tier": "kans",
+   "cancelled": "2026-12-05"
   }
  ],
- "upgraded": [],
- "cancelled": [],
  "all_runs": [
   {
    "region": "vendee",
@@ -62,21 +144,48 @@
    "region_name": "Vendée (Bud Bud)",
    "country": "FR",
    "mode": "trip",
-   "start": "2026-12-10",
-   "end": "2026-12-11",
-   "days": 2,
-   "lead_days": 5,
+   "start": "2026-12-09",
+   "end": "2026-12-12",
+   "days": 4,
+   "lead_days": 4,
    "tier": "waarschijnlijk",
    "models_agree_days": 0,
-   "strict_days": 1,
+   "strict_days": 0,
    "powerful_days": 0,
    "spots": [
     "Bud Bud",
     "La Sauzaie"
    ],
    "dates": [
+    "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
+   ],
+   "qualifies": true,
+   "below_threshold": []
+  },
+  {
+   "region": "vendee",
+   "region_name": "Vendée (Bud Bud)",
+   "country": "FR",
+   "mode": "trip",
+   "start": "2026-12-16",
+   "end": "2026-12-18",
+   "days": 3,
+   "lead_days": 11,
+   "tier": "kans",
+   "models_agree_days": 3,
+   "strict_days": 3,
+   "powerful_days": 3,
+   "spots": [
+    "Bud Bud",
+    "La Sauzaie"
+   ],
+   "dates": [
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
    ],
    "qualifies": true,
    "below_threshold": []
@@ -91,7 +200,7 @@
    "days": 3,
    "lead_days": 0,
    "tier": "bevestigd",
-   "models_agree_days": 3,
+   "models_agree_days": 2,
    "strict_days": 2,
    "powerful_days": 0,
    "spots": [
@@ -102,31 +211,6 @@
     "2026-12-05",
     "2026-12-06",
     "2026-12-07"
-   ],
-   "qualifies": true,
-   "below_threshold": []
-  },
-  {
-   "region": "crozon",
-   "region_name": "Crozon (Lostmarc'h)",
-   "country": "FR",
-   "mode": "trip",
-   "start": "2026-12-09",
-   "end": "2026-12-11",
-   "days": 3,
-   "lead_days": 4,
-   "tier": "waarschijnlijk",
-   "models_agree_days": 0,
-   "strict_days": 1,
-   "powerful_days": 0,
-   "spots": [
-    "La Palue",
-    "Lostmarc'h"
-   ],
-   "dates": [
-    "2026-12-09",
-    "2026-12-10",
-    "2026-12-11"
    ],
    "qualifies": true,
    "below_threshold": []
@@ -161,10 +245,10 @@
    "region_name": "Cap Ferret",
    "country": "FR",
    "mode": "trip",
-   "start": "2026-12-09",
+   "start": "2026-12-10",
    "end": "2026-12-12",
-   "days": 4,
-   "lead_days": 4,
+   "days": 3,
+   "lead_days": 5,
    "tier": "waarschijnlijk",
    "models_agree_days": 0,
    "strict_days": 0,
@@ -174,7 +258,6 @@
     "Le Truc Vert"
    ],
    "dates": [
-    "2026-12-09",
     "2026-12-10",
     "2026-12-11",
     "2026-12-12"
@@ -189,22 +272,22 @@
    "region_name": "Cap Ferret",
    "country": "FR",
    "mode": "trip",
-   "start": "2026-12-14",
-   "end": "2026-12-16",
+   "start": "2026-12-16",
+   "end": "2026-12-18",
    "days": 3,
-   "lead_days": 9,
+   "lead_days": 11,
    "tier": "kans",
    "models_agree_days": 3,
-   "strict_days": 2,
-   "powerful_days": 2,
+   "strict_days": 3,
+   "powerful_days": 3,
    "spots": [
     "Cap Ferret",
     "Le Truc Vert"
    ],
    "dates": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
    ],
    "qualifies": true,
    "below_threshold": []
