@@ -1,4 +1,2 @@
-Surf: eerdere melding vervallen
-× vervallen: Cap Ferret wo 9 dec
-× vervallen: Sagres wo 9 dec
-× vervallen: Cap Ferret ma 14 dec
+Surf: Cap Ferret (kans)
++ Cap Ferret: ma 14 dec – wo 16 dec (3 d, kans, over 9 d)
