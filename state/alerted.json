@@ -58,9 +58,9 @@
    "region_name": "Crozon (Lostmarc'h)",
    "country": "FR",
    "mode": "trip",
-   "start": "2026-12-05",
+   "start": "2026-12-06",
    "end": "2026-12-07",
-   "days": 3,
+   "days": 2,
    "lead_days": 5,
    "tier": "waarschijnlijk",
    "models_agree_days": 2,
@@ -71,7 +71,6 @@
     "Lostmarc'h"
    ],
    "dates": [
-    "2026-12-05",
     "2026-12-06",
     "2026-12-07"
    ],
@@ -85,9 +84,9 @@
    "region_name": "Vendée (Bud Bud)",
    "country": "FR",
    "mode": "trip",
-   "start": "2026-12-05",
+   "start": "2026-12-06",
    "end": "2026-12-07",
-   "days": 3,
+   "days": 2,
    "lead_days": 4,
    "tier": "waarschijnlijk",
    "models_agree_days": 1,
@@ -98,7 +97,6 @@
     "La Sauzaie"
    ],
    "dates": [
-    "2026-12-05",
     "2026-12-06",
     "2026-12-07"
    ],
@@ -139,9 +137,9 @@
    "region_name": "Vendée (Bud Bud)",
    "country": "FR",
    "mode": "trip",
-   "start": "2026-12-09",
+   "start": "2026-12-11",
    "end": "2026-12-12",
-   "days": 4,
+   "days": 2,
    "lead_days": 6,
    "tier": "waarschijnlijk",
    "models_agree_days": 0,
@@ -152,8 +150,6 @@
     "La Sauzaie"
    ],
    "dates": [
-    "2026-12-09",
-    "2026-12-10",
     "2026-12-11",
     "2026-12-12"
    ],
@@ -191,21 +187,22 @@
    "last_tier": "bevestigd"
   },
   {
-   "region": "vendee",
-   "region_name": "Vendée (Bud Bud)",
+   "region": "biarritz",
+   "region_name": "Zuidwest-Frankrijk (Hossegor – Guéthary)",
    "country": "FR",
    "mode": "trip",
    "start": "2026-12-16",
    "end": "2026-12-18",
    "days": 3,
-   "lead_days": 11,
+   "lead_days": 10,
    "tier": "kans",
    "models_agree_days": 3,
    "strict_days": 3,
    "powerful_days": 3,
    "spots": [
-    "Bud Bud",
-    "La Sauzaie"
+    "La Gravière (Hossegor)",
+    "Lafitenia",
+    "Les Cavaliers (Anglet)"
    ],
    "dates": [
     "2026-12-16",
@@ -214,34 +211,7 @@
    ],
    "qualifies": true,
    "below_threshold": [],
-   "first_alert": "2026-12-05",
-   "last_tier": "kans"
-  },
-  {
-   "region": "capferret",
-   "region_name": "Cap Ferret",
-   "country": "FR",
-   "mode": "trip",
-   "start": "2026-12-16",
-   "end": "2026-12-18",
-   "days": 3,
-   "lead_days": 11,
-   "tier": "kans",
-   "models_agree_days": 3,
-   "strict_days": 3,
-   "powerful_days": 3,
-   "spots": [
-    "Cap Ferret",
-    "Le Truc Vert"
-   ],
-   "dates": [
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18"
-   ],
-   "qualifies": true,
-   "below_threshold": [],
-   "first_alert": "2026-12-05",
+   "first_alert": "2026-12-06",
    "last_tier": "kans"
   }
  ]
