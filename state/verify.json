@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-07T06:23+00:00",
+ "updated": "2026-12-07T13:23+00:00",
  "spot": "Wijk aan Zee",
- "obs_hours": 735,
+ "obs_hours": 742,
  "obs_from": "2026-11-06T17:00",
  "runs": 29,
  "buckets": [
@@ -23,40 +23,40 @@
     "wind_ok": 0.835
    },
    "1-2": {
-    "n": 269,
-    "n_wind": 426,
-    "hs_err": 0.18,
-    "hs_ratio": 0.923,
+    "n": 276,
+    "n_wind": 433,
+    "hs_err": 0.177,
+    "hs_ratio": 0.924,
     "ws_err": 3.6,
     "wd_err": 12,
-    "wind_ok": 0.815
+    "wind_ok": 0.811
    },
    "2-4": {
-    "n": 537,
-    "n_wind": 804,
-    "hs_err": 0.237,
-    "hs_ratio": 0.896,
+    "n": 551,
+    "n_wind": 818,
+    "hs_err": 0.233,
+    "hs_ratio": 0.899,
     "ws_err": 5.0,
     "wd_err": 20,
-    "wind_ok": 0.631
+    "wind_ok": 0.622
    },
    "4-7": {
-    "n": 708,
-    "n_wind": 1105,
-    "hs_err": 0.318,
-    "hs_ratio": 0.925,
+    "n": 729,
+    "n_wind": 1126,
+    "hs_err": 0.316,
+    "hs_ratio": 0.926,
     "ws_err": 6.0,
     "wd_err": 34,
-    "wind_ok": 0.547
+    "wind_ok": 0.541
    },
    "7+": {
-    "n": 1291,
-    "n_wind": 2308,
-    "hs_err": 0.631,
-    "hs_ratio": 0.837,
+    "n": 1352,
+    "n_wind": 2371,
+    "hs_err": 0.656,
+    "hs_ratio": 0.828,
     "ws_err": 5.4,
     "wd_err": 66,
-    "wind_ok": 0.425
+    "wind_ok": 0.419
    }
   },
   "GFS": {
@@ -70,60 +70,60 @@
     "wind_ok": 0.835
    },
    "1-2": {
-    "n": 269,
-    "n_wind": 426,
-    "hs_err": 0.198,
-    "hs_ratio": 0.931,
+    "n": 276,
+    "n_wind": 433,
+    "hs_err": 0.194,
+    "hs_ratio": 0.936,
     "ws_err": 3.5,
     "wd_err": 12,
-    "wind_ok": 0.815
+    "wind_ok": 0.811
    },
    "2-4": {
-    "n": 537,
-    "n_wind": 804,
-    "hs_err": 0.254,
-    "hs_ratio": 0.905,
+    "n": 551,
+    "n_wind": 818,
+    "hs_err": 0.251,
+    "hs_ratio": 0.911,
     "ws_err": 3.5,
     "wd_err": 22,
-    "wind_ok": 0.748
+    "wind_ok": 0.738
    },
    "4-7": {
-    "n": 708,
-    "n_wind": 1105,
-    "hs_err": 0.458,
-    "hs_ratio": 0.922,
-    "ws_err": 5.1,
-    "wd_err": 42,
-    "wind_ok": 0.587
+    "n": 729,
+    "n_wind": 1126,
+    "hs_err": 0.454,
+    "hs_ratio": 0.909,
+    "ws_err": 5.0,
+    "wd_err": 44,
+    "wind_ok": 0.577
    },
    "7+": {
-    "n": 1359,
-    "n_wind": 2466,
-    "hs_err": 0.77,
+    "n": 1422,
+    "n_wind": 2529,
+    "hs_err": 0.776,
     "hs_ratio": 1.0,
     "ws_err": 5.9,
-    "wd_err": 66,
-    "wind_ok": 0.459
+    "wd_err": 67,
+    "wind_ok": 0.456
    }
   },
   "EWAM": {
    "1-2": {
-    "n": 191,
-    "n_wind": 410,
-    "hs_err": 0.151,
-    "hs_ratio": 1.02,
+    "n": 198,
+    "n_wind": 417,
+    "hs_err": 0.149,
+    "hs_ratio": 1.015,
     "ws_err": 3.6,
     "wd_err": 12,
-    "wind_ok": 0.807
+    "wind_ok": 0.803
    },
    "2-4": {
-    "n": 255,
-    "n_wind": 665,
-    "hs_err": 0.182,
-    "hs_ratio": 0.969,
+    "n": 262,
+    "n_wind": 679,
+    "hs_err": 0.18,
+    "hs_ratio": 0.967,
     "ws_err": 4.6,
     "wd_err": 20,
-    "wind_ok": 0.662
+    "wind_ok": 0.651
    },
    "0-1": {
     "n": 61,
@@ -136,21 +136,21 @@
    },
    "4-7": {
     "n": 0,
-    "n_wind": 774,
+    "n_wind": 795,
     "hs_err": null,
     "hs_ratio": null,
     "ws_err": 5.4,
-    "wd_err": 30,
-    "wind_ok": 0.545
+    "wd_err": 29,
+    "wind_ok": 0.537
    },
    "7+": {
     "n": 0,
-    "n_wind": 154,
+    "n_wind": 161,
     "hs_err": null,
     "hs_ratio": null,
     "ws_err": 6.1,
-    "wd_err": 27,
-    "wind_ok": 0.526
+    "wd_err": 28,
+    "wind_ok": 0.516
    }
   }
  },
@@ -167,16 +167,16 @@
   },
   "2-4": {
    "ECMWF": 0.9,
-   "GFS": 1.08,
-   "EWAM": 1.05
+   "GFS": 1.07,
+   "EWAM": 1.04
   },
   "4-7": {
-   "ECMWF": 1.06,
+   "ECMWF": 1.07,
    "GFS": 0.94
   },
   "7+": {
-   "ECMWF": 1.04,
-   "GFS": 0.96
+   "ECMWF": 1.03,
+   "GFS": 0.97
   }
  },
  "min_hours": 36,

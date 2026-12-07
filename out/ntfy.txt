@@ -1,7 +1,4 @@
-Surf: 3 meldingen – Peniche, Sagres, Vendée
-+ Vendée (Bud Bud): wo 9 dec – do 10 dec (2 d, bevestigd, over 2 d)
-+ Peniche: zo 20 dec – di 22 dec (3 d, kans, over 13 d)
-+ Sagres: wo 9 dec – vr 11 dec (3 d, bevestigd, over 2 d)
-× vervallen: Cap Ferret wo 16 dec
-× vervallen: Vendée (Bud Bud) wo 16 dec
-× vervallen: Zuidwest-Frankrijk (Hossegor – Guéthary) wo 16 dec
+Surf: eerdere melding vervallen
+× vervallen: Peniche wo 16 dec
+× vervallen: Peniche zo 20 dec
+× vervallen: Sagres wo 9 dec
