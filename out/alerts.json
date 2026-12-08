@@ -1,58 +1,29 @@
 {
  "generated": "2026-12-08",
- "fetched_at": "2026-12-08T06:14+00:00",
- "notify": false,
- "new": [],
- "upgraded": [],
- "cancelled": [],
- "all_runs": [
-  {
-   "region": "wijkaanzee",
-   "region_name": "Wijk aan Zee & Zandvoort",
-   "country": "NL",
-   "mode": "home",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "days": 1,
-   "lead_days": 4,
-   "tier": "waarschijnlijk",
-   "models_agree_days": 1,
-   "strict_days": 0,
-   "powerful_days": 0,
-   "spots": [
-    "Wijk aan Zee",
-    "Zandvoort"
-   ],
-   "dates": [
-    "2026-12-12"
-   ],
-   "qualifies": false,
-   "below_threshold": [
-    "begint over 4 dagen (thuisspot: max 3)"
-   ]
-  },
+ "fetched_at": "2026-12-08T13:14+00:00",
+ "notify": true,
+ "new": [
   {
    "region": "vendee",
    "region_name": "Vendée (Bud Bud)",
    "country": "FR",
    "mode": "trip",
-   "start": "2026-12-09",
-   "end": "2026-12-12",
-   "days": 4,
-   "lead_days": 1,
-   "tier": "bevestigd",
-   "models_agree_days": 0,
-   "strict_days": 0,
-   "powerful_days": 0,
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "days": 3,
+   "lead_days": 13,
+   "tier": "kans",
+   "models_agree_days": 2,
+   "strict_days": 3,
+   "powerful_days": 1,
    "spots": [
     "Bud Bud",
     "La Sauzaie"
    ],
    "dates": [
-    "2026-12-09",
-    "2026-12-10",
-    "2026-12-11",
-    "2026-12-12"
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
    ],
    "qualifies": true,
    "below_threshold": []
@@ -63,12 +34,12 @@
    "country": "FR",
    "mode": "trip",
    "start": "2026-12-15",
-   "end": "2026-12-17",
-   "days": 3,
+   "end": "2026-12-18",
+   "days": 4,
    "lead_days": 7,
    "tier": "waarschijnlijk",
-   "models_agree_days": 2,
-   "strict_days": 0,
+   "models_agree_days": 3,
+   "strict_days": 2,
    "powerful_days": 2,
    "spots": [
     "Cap Ferret",
@@ -77,12 +48,221 @@
    "dates": [
     "2026-12-15",
     "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "qualifies": true,
+   "below_threshold": []
+  },
+  {
+   "region": "biarritz",
+   "region_name": "Zuidwest-Frankrijk (Hossegor – Guéthary)",
+   "country": "FR",
+   "mode": "trip",
+   "start": "2026-12-14",
+   "end": "2026-12-17",
+   "days": 4,
+   "lead_days": 6,
+   "tier": "waarschijnlijk",
+   "models_agree_days": 2,
+   "strict_days": 1,
+   "powerful_days": 2,
+   "spots": [
+    "La Gravière (Hossegor)",
+    "Lafitenia",
+    "Les Cavaliers (Anglet)"
+   ],
+   "dates": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
     "2026-12-17"
+   ],
+   "qualifies": true,
+   "below_threshold": []
+  },
+  {
+   "region": "peniche",
+   "region_name": "Peniche",
+   "country": "PT",
+   "mode": "trip",
+   "start": "2026-12-16",
+   "end": "2026-12-18",
+   "days": 3,
+   "lead_days": 8,
+   "tier": "kans",
+   "models_agree_days": 3,
+   "strict_days": 3,
+   "powerful_days": 3,
+   "spots": [
+    "Lagide",
+    "Supertubos"
+   ],
+   "dates": [
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "qualifies": true,
+   "below_threshold": []
+  }
+ ],
+ "upgraded": [],
+ "cancelled": [],
+ "all_runs": [
+  {
+   "region": "vendee",
+   "region_name": "Vendée (Bud Bud)",
+   "country": "FR",
+   "mode": "trip",
+   "start": "2026-12-10",
+   "end": "2026-12-12",
+   "days": 3,
+   "lead_days": 2,
+   "tier": "bevestigd",
+   "models_agree_days": 0,
+   "strict_days": 0,
+   "powerful_days": 0,
+   "spots": [
+    "Bud Bud"
+   ],
+   "dates": [
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12"
+   ],
+   "qualifies": true,
+   "below_threshold": []
+  },
+  {
+   "region": "vendee",
+   "region_name": "Vendée (Bud Bud)",
+   "country": "FR",
+   "mode": "trip",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "days": 3,
+   "lead_days": 13,
+   "tier": "kans",
+   "models_agree_days": 2,
+   "strict_days": 3,
+   "powerful_days": 1,
+   "spots": [
+    "Bud Bud",
+    "La Sauzaie"
+   ],
+   "dates": [
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "qualifies": true,
+   "below_threshold": []
+  },
+  {
+   "region": "capferret",
+   "region_name": "Cap Ferret",
+   "country": "FR",
+   "mode": "trip",
+   "start": "2026-12-10",
+   "end": "2026-12-12",
+   "days": 3,
+   "lead_days": 2,
+   "tier": "bevestigd",
+   "models_agree_days": 0,
+   "strict_days": 0,
+   "powerful_days": 1,
+   "spots": [
+    "Cap Ferret",
+    "Le Truc Vert"
+   ],
+   "dates": [
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12"
    ],
    "qualifies": false,
    "below_threshold": [
     "0 strenge dagen (minimaal 1)"
    ]
+  },
+  {
+   "region": "capferret",
+   "region_name": "Cap Ferret",
+   "country": "FR",
+   "mode": "trip",
+   "start": "2026-12-15",
+   "end": "2026-12-18",
+   "days": 4,
+   "lead_days": 7,
+   "tier": "waarschijnlijk",
+   "models_agree_days": 3,
+   "strict_days": 2,
+   "powerful_days": 2,
+   "spots": [
+    "Cap Ferret",
+    "Le Truc Vert"
+   ],
+   "dates": [
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "qualifies": true,
+   "below_threshold": []
+  },
+  {
+   "region": "biarritz",
+   "region_name": "Zuidwest-Frankrijk (Hossegor – Guéthary)",
+   "country": "FR",
+   "mode": "trip",
+   "start": "2026-12-14",
+   "end": "2026-12-17",
+   "days": 4,
+   "lead_days": 6,
+   "tier": "waarschijnlijk",
+   "models_agree_days": 2,
+   "strict_days": 1,
+   "powerful_days": 2,
+   "spots": [
+    "La Gravière (Hossegor)",
+    "Lafitenia",
+    "Les Cavaliers (Anglet)"
+   ],
+   "dates": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17"
+   ],
+   "qualifies": true,
+   "below_threshold": []
+  },
+  {
+   "region": "peniche",
+   "region_name": "Peniche",
+   "country": "PT",
+   "mode": "trip",
+   "start": "2026-12-16",
+   "end": "2026-12-18",
+   "days": 3,
+   "lead_days": 8,
+   "tier": "kans",
+   "models_agree_days": 3,
+   "strict_days": 3,
+   "powerful_days": 3,
+   "spots": [
+    "Lagide",
+    "Supertubos"
+   ],
+   "dates": [
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "qualifies": true,
+   "below_threshold": []
   },
   {
    "region": "sagres",
