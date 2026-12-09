@@ -1,38 +1,13 @@
 {
  "events": [
   {
-   "region": "wijkaanzee",
-   "region_name": "Wijk aan Zee & Zandvoort",
-   "country": "NL",
-   "mode": "home",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "days": 1,
-   "lead_days": 3,
-   "tier": "bevestigd",
-   "models_agree_days": 1,
-   "strict_days": 0,
-   "powerful_days": 0,
-   "spots": [
-    "Wijk aan Zee",
-    "Zandvoort"
-   ],
-   "dates": [
-    "2026-12-12"
-   ],
-   "qualifies": true,
-   "below_threshold": [],
-   "first_alert": "2026-12-09",
-   "last_tier": "bevestigd"
-  },
-  {
    "region": "vendee",
    "region_name": "Vendée (Bud Bud)",
    "country": "FR",
    "mode": "trip",
    "start": "2026-12-09",
-   "end": "2026-12-10",
-   "days": 2,
+   "end": "2026-12-12",
+   "days": 4,
    "lead_days": 0,
    "tier": "bevestigd",
    "models_agree_days": 1,
@@ -44,7 +19,9 @@
    ],
    "dates": [
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12"
    ],
    "qualifies": true,
    "below_threshold": [],
@@ -78,30 +55,33 @@
    "last_tier": "waarschijnlijk"
   },
   {
-   "region": "sagres",
-   "region_name": "Sagres",
-   "country": "PT",
+   "region": "biarritz",
+   "region_name": "Zuidwest-Frankrijk (Hossegor – Guéthary)",
+   "country": "FR",
    "mode": "trip",
-   "start": "2026-12-09",
-   "end": "2026-12-11",
-   "days": 3,
-   "lead_days": 0,
-   "tier": "bevestigd",
-   "models_agree_days": 3,
-   "strict_days": 3,
-   "powerful_days": 0,
+   "start": "2026-12-14",
+   "end": "2026-12-17",
+   "days": 4,
+   "lead_days": 5,
+   "tier": "waarschijnlijk",
+   "models_agree_days": 2,
+   "strict_days": 1,
+   "powerful_days": 3,
    "spots": [
-    "Tonel"
+    "La Gravière (Hossegor)",
+    "Lafitenia",
+    "Les Cavaliers (Anglet)"
    ],
    "dates": [
-    "2026-12-09",
-    "2026-12-10",
-    "2026-12-11"
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17"
    ],
    "qualifies": true,
    "below_threshold": [],
    "first_alert": "2026-12-09",
-   "last_tier": "bevestigd"
+   "last_tier": "waarschijnlijk"
   }
  ]
 }
