@@ -1,74 +1,146 @@
 {
- "generated": "2026-12-10",
- "fetched_at": "2026-12-10T13:14+00:00",
+ "generated": "2026-12-11",
+ "fetched_at": "2026-12-11T06:14+00:00",
  "notify": true,
- "new": [],
- "upgraded": [],
- "cancelled": [
+ "new": [
   {
    "region": "wijkaanzee",
    "region_name": "Wijk aan Zee & Zandvoort",
    "country": "NL",
    "mode": "home",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
+   "start": "2026-12-14",
+   "end": "2026-12-14",
    "days": 1,
-   "lead_days": 2,
+   "lead_days": 3,
    "tier": "bevestigd",
    "models_agree_days": 0,
    "strict_days": 0,
    "powerful_days": 0,
    "spots": [
-    "Wijk aan Zee",
     "Zandvoort"
    ],
    "dates": [
-    "2026-12-12"
+    "2026-12-14"
    ],
    "qualifies": true,
-   "below_threshold": [],
-   "first_alert": "2026-12-10",
-   "last_tier": "bevestigd",
-   "cancelled": "2026-12-10"
-  }
- ],
- "all_runs": [
-  {
-   "region": "wijkaanzee",
-   "region_name": "Wijk aan Zee & Zandvoort",
-   "country": "NL",
-   "mode": "home",
-   "start": "2026-12-22",
-   "end": "2026-12-22",
-   "days": 1,
-   "lead_days": 12,
-   "tier": "kans",
-   "models_agree_days": 1,
-   "strict_days": 0,
-   "powerful_days": 0,
-   "spots": [
-    "Wijk aan Zee",
-    "Zandvoort"
-   ],
-   "dates": [
-    "2026-12-22"
-   ],
-   "qualifies": false,
-   "below_threshold": [
-    "begint over 12 dagen (thuisspot: max 3)"
-   ]
+   "below_threshold": []
   },
   {
    "region": "vendee",
    "region_name": "Vendée (Bud Bud)",
    "country": "FR",
    "mode": "trip",
-   "start": "2026-12-10",
-   "end": "2026-12-12",
+   "start": "2026-12-14",
+   "end": "2026-12-18",
+   "days": 5,
+   "lead_days": 3,
+   "tier": "bevestigd",
+   "models_agree_days": 1,
+   "strict_days": 2,
+   "powerful_days": 3,
+   "spots": [
+    "Bud Bud",
+    "La Sauzaie"
+   ],
+   "dates": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "qualifies": true,
+   "below_threshold": []
+  },
+  {
+   "region": "capferret",
+   "region_name": "Cap Ferret",
+   "country": "FR",
+   "mode": "trip",
+   "start": "2026-12-15",
+   "end": "2026-12-18",
+   "days": 4,
+   "lead_days": 4,
+   "tier": "waarschijnlijk",
+   "models_agree_days": 1,
+   "strict_days": 2,
+   "powerful_days": 3,
+   "spots": [
+    "Cap Ferret",
+    "Le Truc Vert"
+   ],
+   "dates": [
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "qualifies": true,
+   "below_threshold": []
+  },
+  {
+   "region": "biarritz",
+   "region_name": "Zuidwest-Frankrijk (Hossegor – Guéthary)",
+   "country": "FR",
+   "mode": "trip",
+   "start": "2026-12-16",
+   "end": "2026-12-18",
    "days": 3,
+   "lead_days": 5,
+   "tier": "waarschijnlijk",
+   "models_agree_days": 1,
+   "strict_days": 2,
+   "powerful_days": 3,
+   "spots": [
+    "La Gravière (Hossegor)",
+    "Lafitenia",
+    "Les Cavaliers (Anglet)"
+   ],
+   "dates": [
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "qualifies": true,
+   "below_threshold": []
+  }
+ ],
+ "upgraded": [],
+ "cancelled": [],
+ "all_runs": [
+  {
+   "region": "wijkaanzee",
+   "region_name": "Wijk aan Zee & Zandvoort",
+   "country": "NL",
+   "mode": "home",
+   "start": "2026-12-14",
+   "end": "2026-12-14",
+   "days": 1,
+   "lead_days": 3,
+   "tier": "bevestigd",
+   "models_agree_days": 0,
+   "strict_days": 0,
+   "powerful_days": 0,
+   "spots": [
+    "Zandvoort"
+   ],
+   "dates": [
+    "2026-12-14"
+   ],
+   "qualifies": true,
+   "below_threshold": []
+  },
+  {
+   "region": "vendee",
+   "region_name": "Vendée (Bud Bud)",
+   "country": "FR",
+   "mode": "trip",
+   "start": "2026-12-11",
+   "end": "2026-12-12",
+   "days": 2,
    "lead_days": 0,
    "tier": "bevestigd",
-   "models_agree_days": 3,
+   "models_agree_days": 2,
    "strict_days": 0,
    "powerful_days": 0,
    "spots": [
@@ -76,9 +148,87 @@
     "La Sauzaie"
    ],
    "dates": [
-    "2026-12-10",
     "2026-12-11",
     "2026-12-12"
+   ],
+   "qualifies": true,
+   "below_threshold": []
+  },
+  {
+   "region": "vendee",
+   "region_name": "Vendée (Bud Bud)",
+   "country": "FR",
+   "mode": "trip",
+   "start": "2026-12-14",
+   "end": "2026-12-18",
+   "days": 5,
+   "lead_days": 3,
+   "tier": "bevestigd",
+   "models_agree_days": 1,
+   "strict_days": 2,
+   "powerful_days": 3,
+   "spots": [
+    "Bud Bud",
+    "La Sauzaie"
+   ],
+   "dates": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "qualifies": true,
+   "below_threshold": []
+  },
+  {
+   "region": "capferret",
+   "region_name": "Cap Ferret",
+   "country": "FR",
+   "mode": "trip",
+   "start": "2026-12-15",
+   "end": "2026-12-18",
+   "days": 4,
+   "lead_days": 4,
+   "tier": "waarschijnlijk",
+   "models_agree_days": 1,
+   "strict_days": 2,
+   "powerful_days": 3,
+   "spots": [
+    "Cap Ferret",
+    "Le Truc Vert"
+   ],
+   "dates": [
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "qualifies": true,
+   "below_threshold": []
+  },
+  {
+   "region": "biarritz",
+   "region_name": "Zuidwest-Frankrijk (Hossegor – Guéthary)",
+   "country": "FR",
+   "mode": "trip",
+   "start": "2026-12-16",
+   "end": "2026-12-18",
+   "days": 3,
+   "lead_days": 5,
+   "tier": "waarschijnlijk",
+   "models_agree_days": 1,
+   "strict_days": 2,
+   "powerful_days": 3,
+   "spots": [
+    "La Gravière (Hossegor)",
+    "Lafitenia",
+    "Les Cavaliers (Anglet)"
+   ],
+   "dates": [
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
    ],
    "qualifies": true,
    "below_threshold": []
