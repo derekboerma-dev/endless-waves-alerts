@@ -105,13 +105,18 @@
    "ECMWF": 0.974,
    "GFS": 1.102,
    "EWAM": 1.031
+  },
+  "2026-12-12": {
+   "ECMWF": 0.93,
+   "GFS": 1.014,
+   "EWAM": 1.129
   }
  },
  "factor": {
-  "ECMWF": 0.899,
-  "GFS": 0.912,
-  "EWAM": 1.042
+  "ECMWF": 0.914,
+  "GFS": 0.947,
+  "EWAM": 1.045
  },
- "n_days": 22,
+ "n_days": 23,
  "rule": "boei >= 0.5 m, golven niet van het land"
 }
