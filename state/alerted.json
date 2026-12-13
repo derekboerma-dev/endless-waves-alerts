@@ -6,8 +6,8 @@
    "country": "FR",
    "mode": "trip",
    "start": "2026-12-14",
-   "end": "2026-12-17",
-   "days": 4,
+   "end": "2026-12-15",
+   "days": 2,
    "lead_days": 3,
    "tier": "bevestigd",
    "models_agree_days": 1,
@@ -19,9 +19,7 @@
    ],
    "dates": [
     "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17"
+    "2026-12-15"
    ],
    "qualifies": true,
    "below_threshold": [],
@@ -29,42 +27,13 @@
    "last_tier": "bevestigd"
   },
   {
-   "region": "biarritz",
-   "region_name": "Zuidwest-Frankrijk (Hossegor – Guéthary)",
-   "country": "FR",
-   "mode": "trip",
-   "start": "2026-12-16",
-   "end": "2026-12-19",
-   "days": 4,
-   "lead_days": 5,
-   "tier": "waarschijnlijk",
-   "models_agree_days": 1,
-   "strict_days": 2,
-   "powerful_days": 3,
-   "spots": [
-    "La Gravière (Hossegor)",
-    "Lafitenia",
-    "Les Cavaliers (Anglet)"
-   ],
-   "dates": [
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19"
-   ],
-   "qualifies": true,
-   "below_threshold": [],
-   "first_alert": "2026-12-11",
-   "last_tier": "waarschijnlijk"
-  },
-  {
    "region": "capferret",
    "region_name": "Cap Ferret",
    "country": "FR",
    "mode": "trip",
-   "start": "2026-12-12",
+   "start": "2026-12-14",
    "end": "2026-12-16",
-   "days": 5,
+   "days": 3,
    "lead_days": 1,
    "tier": "bevestigd",
    "models_agree_days": 2,
@@ -75,8 +44,6 @@
     "Le Truc Vert"
    ],
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-14",
     "2026-12-15",
     "2026-12-16"
@@ -92,8 +59,8 @@
    "country": "PT",
    "mode": "trip",
    "start": "2026-12-15",
-   "end": "2026-12-19",
-   "days": 5,
+   "end": "2026-12-18",
+   "days": 4,
    "lead_days": 3,
    "tier": "bevestigd",
    "models_agree_days": 2,
@@ -107,13 +74,41 @@
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18",
-    "2026-12-19"
+    "2026-12-18"
    ],
    "qualifies": true,
    "below_threshold": [],
    "first_alert": "2026-12-12",
    "last_tier": "bevestigd"
+  },
+  {
+   "region": "biarritz",
+   "region_name": "Zuidwest-Frankrijk (Hossegor – Guéthary)",
+   "country": "FR",
+   "mode": "trip",
+   "start": "2026-12-25",
+   "end": "2026-12-28",
+   "days": 4,
+   "lead_days": 12,
+   "tier": "kans",
+   "models_agree_days": 3,
+   "strict_days": 3,
+   "powerful_days": 4,
+   "spots": [
+    "La Gravière (Hossegor)",
+    "Lafitenia",
+    "Les Cavaliers (Anglet)"
+   ],
+   "dates": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28"
+   ],
+   "qualifies": true,
+   "below_threshold": [],
+   "first_alert": "2026-12-13",
+   "last_tier": "kans"
   }
  ]
 }
