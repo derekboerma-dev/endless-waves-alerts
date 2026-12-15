@@ -1,34 +1,36 @@
 {
- "generated": "2026-12-14",
- "fetched_at": "2026-12-14T13:14+00:00",
+ "generated": "2026-12-15",
+ "fetched_at": "2026-12-15T06:14+00:00",
  "notify": true,
  "new": [
   {
-   "region": "vendee",
-   "region_name": "Vendée (Bud Bud)",
-   "country": "FR",
+   "region": "peniche",
+   "region_name": "Peniche",
+   "country": "PT",
    "mode": "trip",
-   "start": "2026-12-24",
-   "end": "2026-12-27",
-   "days": 4,
-   "lead_days": 10,
-   "tier": "kans",
-   "models_agree_days": 4,
-   "strict_days": 4,
+   "start": "2026-12-15",
+   "end": "2026-12-17",
+   "days": 3,
+   "lead_days": 0,
+   "tier": "bevestigd",
+   "models_agree_days": 2,
+   "strict_days": 2,
    "powerful_days": 2,
    "spots": [
-    "Bud Bud",
-    "La Sauzaie"
+    "Lagide",
+    "Supertubos"
    ],
    "dates": [
-    "2026-12-24",
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27"
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17"
    ],
    "qualifies": true,
    "below_threshold": []
-  },
+  }
+ ],
+ "upgraded": [],
+ "cancelled": [
   {
    "region": "capferret",
    "region_name": "Cap Ferret",
@@ -53,38 +55,10 @@
     "2026-12-28"
    ],
    "qualifies": true,
-   "below_threshold": []
-  }
- ],
- "upgraded": [],
- "cancelled": [
-  {
-   "region": "peniche",
-   "region_name": "Peniche",
-   "country": "PT",
-   "mode": "trip",
-   "start": "2026-12-15",
-   "end": "2026-12-17",
-   "days": 3,
-   "lead_days": 1,
-   "tier": "bevestigd",
-   "models_agree_days": 2,
-   "strict_days": 2,
-   "powerful_days": 3,
-   "spots": [
-    "Lagide",
-    "Supertubos"
-   ],
-   "dates": [
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17"
-   ],
-   "qualifies": true,
    "below_threshold": [],
    "first_alert": "2026-12-14",
-   "last_tier": "bevestigd",
-   "cancelled": "2026-12-14"
+   "last_tier": "kans",
+   "cancelled": "2026-12-15"
   }
  ],
  "all_runs": [
@@ -96,10 +70,10 @@
    "start": "2026-12-22",
    "end": "2026-12-22",
    "days": 1,
-   "lead_days": 8,
-   "tier": "kans",
-   "models_agree_days": 1,
-   "strict_days": 0,
+   "lead_days": 7,
+   "tier": "waarschijnlijk",
+   "models_agree_days": 0,
+   "strict_days": 1,
    "powerful_days": 0,
    "spots": [
     "Wijk aan Zee",
@@ -110,7 +84,7 @@
    ],
    "qualifies": false,
    "below_threshold": [
-    "begint over 8 dagen (thuisspot: max 3)"
+    "begint over 7 dagen (thuisspot: max 3)"
    ]
   },
   {
@@ -118,45 +92,19 @@
    "region_name": "Vendée (Bud Bud)",
    "country": "FR",
    "mode": "trip",
-   "start": "2026-12-14",
-   "end": "2026-12-15",
-   "days": 2,
-   "lead_days": 0,
-   "tier": "bevestigd",
-   "models_agree_days": 2,
-   "strict_days": 0,
-   "powerful_days": 0,
-   "spots": [
-    "Bud Bud",
-    "La Sauzaie"
-   ],
-   "dates": [
-    "2026-12-14",
-    "2026-12-15"
-   ],
-   "qualifies": true,
-   "below_threshold": []
-  },
-  {
-   "region": "vendee",
-   "region_name": "Vendée (Bud Bud)",
-   "country": "FR",
-   "mode": "trip",
-   "start": "2026-12-24",
+   "start": "2026-12-26",
    "end": "2026-12-27",
-   "days": 4,
-   "lead_days": 10,
+   "days": 2,
+   "lead_days": 11,
    "tier": "kans",
-   "models_agree_days": 4,
-   "strict_days": 4,
-   "powerful_days": 2,
+   "models_agree_days": 2,
+   "strict_days": 2,
+   "powerful_days": 1,
    "spots": [
     "Bud Bud",
     "La Sauzaie"
    ],
    "dates": [
-    "2026-12-24",
-    "2026-12-25",
     "2026-12-26",
     "2026-12-27"
    ],
@@ -168,49 +116,22 @@
    "region_name": "Cap Ferret",
    "country": "FR",
    "mode": "trip",
-   "start": "2026-12-14",
+   "start": "2026-12-15",
    "end": "2026-12-17",
-   "days": 4,
+   "days": 3,
    "lead_days": 0,
    "tier": "bevestigd",
-   "models_agree_days": 2,
-   "strict_days": 2,
+   "models_agree_days": 3,
+   "strict_days": 1,
    "powerful_days": 3,
    "spots": [
     "Cap Ferret",
     "Le Truc Vert"
    ],
    "dates": [
-    "2026-12-14",
     "2026-12-15",
     "2026-12-16",
     "2026-12-17"
-   ],
-   "qualifies": true,
-   "below_threshold": []
-  },
-  {
-   "region": "capferret",
-   "region_name": "Cap Ferret",
-   "country": "FR",
-   "mode": "trip",
-   "start": "2026-12-25",
-   "end": "2026-12-28",
-   "days": 4,
-   "lead_days": 11,
-   "tier": "kans",
-   "models_agree_days": 4,
-   "strict_days": 3,
-   "powerful_days": 4,
-   "spots": [
-    "Cap Ferret",
-    "Le Truc Vert"
-   ],
-   "dates": [
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28"
    ],
    "qualifies": true,
    "below_threshold": []
@@ -220,24 +141,48 @@
    "region_name": "Zuidwest-Frankrijk (Hossegor – Guéthary)",
    "country": "FR",
    "mode": "trip",
-   "start": "2026-12-15",
+   "start": "2026-12-16",
    "end": "2026-12-18",
-   "days": 4,
+   "days": 3,
    "lead_days": 1,
    "tier": "bevestigd",
-   "models_agree_days": 2,
-   "strict_days": 4,
-   "powerful_days": 4,
+   "models_agree_days": 1,
+   "strict_days": 2,
+   "powerful_days": 3,
    "spots": [
     "La Gravière (Hossegor)",
     "Lafitenia",
     "Les Cavaliers (Anglet)"
    ],
    "dates": [
-    "2026-12-15",
     "2026-12-16",
     "2026-12-17",
     "2026-12-18"
+   ],
+   "qualifies": true,
+   "below_threshold": []
+  },
+  {
+   "region": "peniche",
+   "region_name": "Peniche",
+   "country": "PT",
+   "mode": "trip",
+   "start": "2026-12-15",
+   "end": "2026-12-17",
+   "days": 3,
+   "lead_days": 0,
+   "tier": "bevestigd",
+   "models_agree_days": 2,
+   "strict_days": 2,
+   "powerful_days": 2,
+   "spots": [
+    "Lagide",
+    "Supertubos"
+   ],
+   "dates": [
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17"
    ],
    "qualifies": true,
    "below_threshold": []

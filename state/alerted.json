@@ -31,9 +31,9 @@
    "region_name": "Cap Ferret",
    "country": "FR",
    "mode": "trip",
-   "start": "2026-12-14",
+   "start": "2026-12-15",
    "end": "2026-12-17",
-   "days": 4,
+   "days": 3,
    "lead_days": 1,
    "tier": "bevestigd",
    "models_agree_days": 2,
@@ -44,7 +44,6 @@
     "Le Truc Vert"
    ],
    "dates": [
-    "2026-12-14",
     "2026-12-15",
     "2026-12-16",
     "2026-12-17"
@@ -59,9 +58,9 @@
    "region_name": "Zuidwest-Frankrijk (Hossegor – Guéthary)",
    "country": "FR",
    "mode": "trip",
-   "start": "2026-12-15",
+   "start": "2026-12-16",
    "end": "2026-12-18",
-   "days": 4,
+   "days": 3,
    "lead_days": 2,
    "tier": "bevestigd",
    "models_agree_days": 2,
@@ -73,7 +72,6 @@
     "Les Cavaliers (Anglet)"
    ],
    "dates": [
-    "2026-12-15",
     "2026-12-16",
     "2026-12-17",
     "2026-12-18"
@@ -88,9 +86,9 @@
    "region_name": "Vendée (Bud Bud)",
    "country": "FR",
    "mode": "trip",
-   "start": "2026-12-24",
+   "start": "2026-12-26",
    "end": "2026-12-27",
-   "days": 4,
+   "days": 2,
    "lead_days": 10,
    "tier": "kans",
    "models_agree_days": 4,
@@ -101,8 +99,6 @@
     "La Sauzaie"
    ],
    "dates": [
-    "2026-12-24",
-    "2026-12-25",
     "2026-12-26",
     "2026-12-27"
    ],
@@ -112,32 +108,31 @@
    "last_tier": "kans"
   },
   {
-   "region": "capferret",
-   "region_name": "Cap Ferret",
-   "country": "FR",
+   "region": "peniche",
+   "region_name": "Peniche",
+   "country": "PT",
    "mode": "trip",
-   "start": "2026-12-25",
-   "end": "2026-12-28",
-   "days": 4,
-   "lead_days": 11,
-   "tier": "kans",
-   "models_agree_days": 4,
-   "strict_days": 3,
-   "powerful_days": 4,
+   "start": "2026-12-15",
+   "end": "2026-12-17",
+   "days": 3,
+   "lead_days": 0,
+   "tier": "bevestigd",
+   "models_agree_days": 2,
+   "strict_days": 2,
+   "powerful_days": 2,
    "spots": [
-    "Cap Ferret",
-    "Le Truc Vert"
+    "Lagide",
+    "Supertubos"
    ],
    "dates": [
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28"
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17"
    ],
    "qualifies": true,
    "below_threshold": [],
-   "first_alert": "2026-12-14",
-   "last_tier": "kans"
+   "first_alert": "2026-12-15",
+   "last_tier": "bevestigd"
   }
  ]
 }
