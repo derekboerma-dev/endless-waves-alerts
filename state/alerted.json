@@ -115,8 +115,8 @@
    "country": "FR",
    "mode": "trip",
    "start": "2026-12-23",
-   "end": "2026-12-24",
-   "days": 2,
+   "end": "2026-12-25",
+   "days": 3,
    "lead_days": 6,
    "tier": "waarschijnlijk",
    "models_agree_days": 0,
@@ -128,7 +128,8 @@
    ],
    "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "qualifies": true,
    "below_threshold": [],
