@@ -1,11 +1,36 @@
 {
  "generated": "2026-12-17",
- "fetched_at": "2026-12-17T13:14+00:00",
+ "fetched_at": "2026-12-17T19:44+00:00",
  "notify": false,
  "new": [],
  "upgraded": [],
  "cancelled": [],
  "all_runs": [
+  {
+   "region": "wijkaanzee",
+   "region_name": "Wijk aan Zee & Zandvoort",
+   "country": "NL",
+   "mode": "home",
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "days": 1,
+   "lead_days": 6,
+   "tier": "waarschijnlijk",
+   "models_agree_days": 0,
+   "strict_days": 0,
+   "powerful_days": 0,
+   "spots": [
+    "Wijk aan Zee",
+    "Zandvoort"
+   ],
+   "dates": [
+    "2026-12-23"
+   ],
+   "qualifies": false,
+   "below_threshold": [
+    "begint over 6 dagen (thuisspot: max 3)"
+   ]
+  },
   {
    "region": "vendee",
    "region_name": "Vendée (Bud Bud)",
@@ -42,7 +67,7 @@
    "lead_days": 6,
    "tier": "waarschijnlijk",
    "models_agree_days": 1,
-   "strict_days": 2,
+   "strict_days": 1,
    "powerful_days": 2,
    "spots": [
     "La Gravière (Hossegor)",
