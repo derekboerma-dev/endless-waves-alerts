@@ -1,10 +1,8 @@
 {
  "generated": "2026-12-19",
- "fetched_at": "2026-12-19T13:13+00:00",
+ "fetched_at": "2026-12-19T13:22+00:00",
  "notify": true,
- "new": [],
- "upgraded": [],
- "cancelled": [
+ "new": [
   {
    "region": "wijkaanzee",
    "region_name": "Wijk aan Zee & Zandvoort",
@@ -13,7 +11,7 @@
    "start": "2026-12-21",
    "end": "2026-12-21",
    "days": 1,
-   "lead_days": 3,
+   "lead_days": 2,
    "tier": "bevestigd",
    "models_agree_days": 0,
    "strict_days": 0,
@@ -26,13 +24,35 @@
     "2026-12-21"
    ],
    "qualifies": true,
-   "below_threshold": [],
-   "first_alert": "2026-12-18",
-   "last_tier": "bevestigd",
-   "cancelled": "2026-12-19"
+   "below_threshold": []
   }
  ],
+ "upgraded": [],
+ "cancelled": [],
  "all_runs": [
+  {
+   "region": "wijkaanzee",
+   "region_name": "Wijk aan Zee & Zandvoort",
+   "country": "NL",
+   "mode": "home",
+   "start": "2026-12-21",
+   "end": "2026-12-21",
+   "days": 1,
+   "lead_days": 2,
+   "tier": "bevestigd",
+   "models_agree_days": 0,
+   "strict_days": 0,
+   "powerful_days": 0,
+   "spots": [
+    "Wijk aan Zee",
+    "Zandvoort"
+   ],
+   "dates": [
+    "2026-12-21"
+   ],
+   "qualifies": true,
+   "below_threshold": []
+  },
   {
    "region": "vendee",
    "region_name": "Vendée (Bud Bud)",
@@ -122,7 +142,7 @@
    "days": 3,
    "lead_days": 5,
    "tier": "waarschijnlijk",
-   "models_agree_days": 2,
+   "models_agree_days": 3,
    "strict_days": 3,
    "powerful_days": 2,
    "spots": [
