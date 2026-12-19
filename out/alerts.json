@@ -1,32 +1,36 @@
 {
- "generated": "2026-12-18",
- "fetched_at": "2026-12-18T21:57+00:00",
+ "generated": "2026-12-19",
+ "fetched_at": "2026-12-19T06:14+00:00",
  "notify": true,
  "new": [
   {
-   "region": "wijkaanzee",
-   "region_name": "Wijk aan Zee & Zandvoort",
-   "country": "NL",
-   "mode": "home",
-   "start": "2026-12-21",
-   "end": "2026-12-22",
-   "days": 2,
-   "lead_days": 3,
-   "tier": "bevestigd",
-   "models_agree_days": 0,
-   "strict_days": 0,
-   "powerful_days": 0,
+   "region": "sagres",
+   "region_name": "Sagres",
+   "country": "PT",
+   "mode": "trip",
+   "start": "2026-12-24",
+   "end": "2026-12-26",
+   "days": 3,
+   "lead_days": 5,
+   "tier": "waarschijnlijk",
+   "models_agree_days": 2,
+   "strict_days": 3,
+   "powerful_days": 2,
    "spots": [
-    "Wijk aan Zee",
-    "Zandvoort"
+    "Beliche",
+    "Tonel"
    ],
    "dates": [
-    "2026-12-21",
-    "2026-12-22"
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26"
    ],
    "qualifies": true,
    "below_threshold": []
-  },
+  }
+ ],
+ "upgraded": [],
+ "cancelled": [
   {
    "region": "crozon",
    "region_name": "Crozon (Lostmarc'h)",
@@ -50,38 +54,10 @@
     "2026-12-25"
    ],
    "qualifies": true,
-   "below_threshold": []
-  }
- ],
- "upgraded": [],
- "cancelled": [
-  {
-   "region": "peniche",
-   "region_name": "Peniche",
-   "country": "PT",
-   "mode": "trip",
-   "start": "2026-12-23",
-   "end": "2026-12-25",
-   "days": 3,
-   "lead_days": 5,
-   "tier": "waarschijnlijk",
-   "models_agree_days": 2,
-   "strict_days": 2,
-   "powerful_days": 1,
-   "spots": [
-    "Lagide",
-    "Supertubos"
-   ],
-   "dates": [
-    "2026-12-23",
-    "2026-12-24",
-    "2026-12-25"
-   ],
-   "qualifies": true,
    "below_threshold": [],
    "first_alert": "2026-12-18",
    "last_tier": "waarschijnlijk",
-   "cancelled": "2026-12-18"
+   "cancelled": "2026-12-19"
   }
  ],
  "all_runs": [
@@ -91,11 +67,11 @@
    "country": "NL",
    "mode": "home",
    "start": "2026-12-21",
-   "end": "2026-12-22",
-   "days": 2,
-   "lead_days": 3,
+   "end": "2026-12-21",
+   "days": 1,
+   "lead_days": 2,
    "tier": "bevestigd",
-   "models_agree_days": 0,
+   "models_agree_days": 1,
    "strict_days": 0,
    "powerful_days": 0,
    "spots": [
@@ -103,8 +79,7 @@
     "Zandvoort"
    ],
    "dates": [
-    "2026-12-21",
-    "2026-12-22"
+    "2026-12-21"
    ],
    "qualifies": true,
    "below_threshold": []
@@ -117,11 +92,11 @@
    "start": "2026-12-23",
    "end": "2026-12-26",
    "days": 4,
-   "lead_days": 5,
+   "lead_days": 4,
    "tier": "waarschijnlijk",
    "models_agree_days": 3,
-   "strict_days": 1,
-   "powerful_days": 2,
+   "strict_days": 4,
+   "powerful_days": 3,
    "spots": [
     "Bud Bud",
     "La Sauzaie"
@@ -136,31 +111,6 @@
    "below_threshold": []
   },
   {
-   "region": "crozon",
-   "region_name": "Crozon (Lostmarc'h)",
-   "country": "FR",
-   "mode": "trip",
-   "start": "2026-12-23",
-   "end": "2026-12-25",
-   "days": 3,
-   "lead_days": 5,
-   "tier": "waarschijnlijk",
-   "models_agree_days": 0,
-   "strict_days": 0,
-   "powerful_days": 2,
-   "spots": [
-    "La Palue",
-    "Lostmarc'h"
-   ],
-   "dates": [
-    "2026-12-23",
-    "2026-12-24",
-    "2026-12-25"
-   ],
-   "qualifies": true,
-   "below_threshold": []
-  },
-  {
    "region": "capferret",
    "region_name": "Cap Ferret",
    "country": "FR",
@@ -168,7 +118,7 @@
    "start": "2026-12-23",
    "end": "2026-12-26",
    "days": 4,
-   "lead_days": 5,
+   "lead_days": 4,
    "tier": "waarschijnlijk",
    "models_agree_days": 2,
    "strict_days": 4,
@@ -194,11 +144,11 @@
    "start": "2026-12-23",
    "end": "2026-12-26",
    "days": 4,
-   "lead_days": 5,
+   "lead_days": 4,
    "tier": "waarschijnlijk",
    "models_agree_days": 2,
-   "strict_days": 4,
-   "powerful_days": 3,
+   "strict_days": 3,
+   "powerful_days": 4,
    "spots": [
     "La Gravière (Hossegor)",
     "Lafitenia",
@@ -206,6 +156,31 @@
    ],
    "dates": [
     "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26"
+   ],
+   "qualifies": true,
+   "below_threshold": []
+  },
+  {
+   "region": "sagres",
+   "region_name": "Sagres",
+   "country": "PT",
+   "mode": "trip",
+   "start": "2026-12-24",
+   "end": "2026-12-26",
+   "days": 3,
+   "lead_days": 5,
+   "tier": "waarschijnlijk",
+   "models_agree_days": 2,
+   "strict_days": 3,
+   "powerful_days": 2,
+   "spots": [
+    "Beliche",
+    "Tonel"
+   ],
+   "dates": [
     "2026-12-24",
     "2026-12-25",
     "2026-12-26"
