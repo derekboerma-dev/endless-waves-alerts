@@ -6,8 +6,8 @@
    "country": "FR",
    "mode": "trip",
    "start": "2026-12-23",
-   "end": "2026-12-29",
-   "days": 7,
+   "end": "2026-12-31",
+   "days": 9,
    "lead_days": 6,
    "tier": "waarschijnlijk",
    "models_agree_days": 1,
@@ -25,7 +25,9 @@
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
    ],
    "qualifies": true,
    "below_threshold": [],
@@ -38,8 +40,8 @@
    "country": "FR",
    "mode": "trip",
    "start": "2026-12-22",
-   "end": "2026-12-29",
-   "days": 8,
+   "end": "2026-12-26",
+   "days": 5,
    "lead_days": 5,
    "tier": "waarschijnlijk",
    "models_agree_days": 3,
@@ -54,10 +56,7 @@
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29"
+    "2026-12-26"
    ],
    "qualifies": true,
    "below_threshold": [],
@@ -92,31 +91,30 @@
    "last_tier": "bevestigd"
   },
   {
-   "region": "capferret",
-   "region_name": "Cap Ferret",
+   "region": "vendee",
+   "region_name": "Vendée (Bud Bud)",
    "country": "FR",
    "mode": "trip",
-   "start": "2026-12-25",
-   "end": "2026-12-27",
-   "days": 3,
-   "lead_days": 5,
+   "start": "2026-12-28",
+   "end": "2026-12-29",
+   "days": 2,
+   "lead_days": 6,
    "tier": "waarschijnlijk",
-   "models_agree_days": 3,
-   "strict_days": 2,
+   "models_agree_days": 0,
+   "strict_days": 1,
    "powerful_days": 2,
    "spots": [
-    "Cap Ferret",
-    "Le Truc Vert"
+    "Bud Bud",
+    "La Sauzaie"
    ],
    "dates": [
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27"
+    "2026-12-28",
+    "2026-12-29"
    ],
    "qualifies": true,
    "below_threshold": [],
-   "first_alert": "2026-12-20",
-   "last_tier": "bevestigd"
+   "first_alert": "2026-12-22",
+   "last_tier": "waarschijnlijk"
   }
  ]
 }
