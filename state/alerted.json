@@ -6,8 +6,8 @@
    "country": "FR",
    "mode": "trip",
    "start": "2026-12-23",
-   "end": "2026-12-26",
-   "days": 4,
+   "end": "2026-12-29",
+   "days": 7,
    "lead_days": 6,
    "tier": "waarschijnlijk",
    "models_agree_days": 1,
@@ -22,7 +22,10 @@
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29"
    ],
    "qualifies": true,
    "below_threshold": [],
@@ -34,9 +37,9 @@
    "region_name": "Vendée (Bud Bud)",
    "country": "FR",
    "mode": "trip",
-   "start": "2026-12-21",
-   "end": "2026-12-26",
-   "days": 6,
+   "start": "2026-12-22",
+   "end": "2026-12-29",
+   "days": 8,
    "lead_days": 5,
    "tier": "waarschijnlijk",
    "models_agree_days": 3,
@@ -47,12 +50,14 @@
     "La Sauzaie"
    ],
    "dates": [
-    "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29"
    ],
    "qualifies": true,
    "below_threshold": [],
@@ -91,9 +96,9 @@
    "region_name": "Cap Ferret",
    "country": "FR",
    "mode": "trip",
-   "start": "2026-12-23",
-   "end": "2026-12-26",
-   "days": 4,
+   "start": "2026-12-25",
+   "end": "2026-12-27",
+   "days": 3,
    "lead_days": 5,
    "tier": "waarschijnlijk",
    "models_agree_days": 3,
@@ -104,39 +109,13 @@
     "Le Truc Vert"
    ],
    "dates": [
-    "2026-12-23",
-    "2026-12-24",
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
    ],
    "qualifies": true,
    "below_threshold": [],
    "first_alert": "2026-12-20",
-   "last_tier": "bevestigd"
-  },
-  {
-   "region": "wijkaanzee",
-   "region_name": "Wijk aan Zee & Zandvoort",
-   "country": "NL",
-   "mode": "home",
-   "start": "2026-12-21",
-   "end": "2026-12-21",
-   "days": 1,
-   "lead_days": 0,
-   "tier": "bevestigd",
-   "models_agree_days": 1,
-   "strict_days": 0,
-   "powerful_days": 0,
-   "spots": [
-    "Wijk aan Zee",
-    "Zandvoort"
-   ],
-   "dates": [
-    "2026-12-21"
-   ],
-   "qualifies": true,
-   "below_threshold": [],
-   "first_alert": "2026-12-21",
    "last_tier": "bevestigd"
   }
  ]
