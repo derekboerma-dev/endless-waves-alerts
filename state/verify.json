@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22T19:25+00:00",
+ "updated": "2026-12-23T06:23+00:00",
  "spot": "Wijk aan Zee",
- "obs_hours": 1108,
+ "obs_hours": 1119,
  "obs_from": "2026-11-06T17:00",
- "runs": 44,
+ "runs": 45,
  "buckets": [
   "0-1",
   "1-2",
@@ -14,143 +14,143 @@
  "models": {
   "ECMWF": {
    "0-1": {
-    "n": 145,
-    "n_wind": 192,
-    "hs_err": 0.101,
-    "hs_ratio": 0.947,
+    "n": 146,
+    "n_wind": 193,
+    "hs_err": 0.1,
+    "hs_ratio": 0.949,
     "ws_err": 3.6,
     "wd_err": 14,
-    "wind_ok": 0.849
+    "wind_ok": 0.85
    },
    "1-2": {
-    "n": 505,
-    "n_wind": 679,
+    "n": 508,
+    "n_wind": 682,
     "hs_err": 0.174,
     "hs_ratio": 0.923,
     "ws_err": 3.6,
     "wd_err": 14,
-    "wind_ok": 0.81
+    "wind_ok": 0.809
    },
    "2-4": {
-    "n": 1009,
-    "n_wind": 1310,
+    "n": 1015,
+    "n_wind": 1316,
     "hs_err": 0.211,
     "hs_ratio": 0.914,
     "ws_err": 5.0,
     "wd_err": 18,
-    "wind_ok": 0.685
+    "wind_ok": 0.687
    },
    "4-7": {
-    "n": 1416,
-    "n_wind": 1864,
+    "n": 1425,
+    "n_wind": 1873,
     "hs_err": 0.336,
-    "hs_ratio": 0.933,
+    "hs_ratio": 0.931,
     "ws_err": 6.4,
-    "wd_err": 35,
+    "wd_err": 34,
     "wind_ok": 0.557
    },
    "7+": {
-    "n": 3198,
-    "n_wind": 4374,
-    "hs_err": 0.671,
-    "hs_ratio": 0.871,
+    "n": 3222,
+    "n_wind": 4398,
+    "hs_err": 0.669,
+    "hs_ratio": 0.872,
     "ws_err": 6.7,
     "wd_err": 67,
-    "wind_ok": 0.382
+    "wind_ok": 0.381
    }
   },
   "GFS": {
    "0-1": {
-    "n": 145,
-    "n_wind": 192,
+    "n": 146,
+    "n_wind": 193,
     "hs_err": 0.128,
     "hs_ratio": 0.983,
     "ws_err": 3.6,
     "wd_err": 14,
-    "wind_ok": 0.849
+    "wind_ok": 0.85
    },
    "1-2": {
-    "n": 505,
-    "n_wind": 679,
-    "hs_err": 0.205,
+    "n": 508,
+    "n_wind": 682,
+    "hs_err": 0.206,
     "hs_ratio": 0.936,
     "ws_err": 3.5,
     "wd_err": 14,
-    "wind_ok": 0.81
+    "wind_ok": 0.809
    },
    "2-4": {
-    "n": 1009,
-    "n_wind": 1310,
+    "n": 1015,
+    "n_wind": 1316,
     "hs_err": 0.247,
     "hs_ratio": 0.955,
     "ws_err": 3.7,
     "wd_err": 22,
-    "wind_ok": 0.76
+    "wind_ok": 0.761
    },
    "4-7": {
-    "n": 1416,
-    "n_wind": 1864,
-    "hs_err": 0.477,
+    "n": 1425,
+    "n_wind": 1873,
+    "hs_err": 0.476,
     "hs_ratio": 1.029,
     "ws_err": 6.0,
     "wd_err": 43,
-    "wind_ok": 0.572
+    "wind_ok": 0.573
    },
    "7+": {
-    "n": 3483,
-    "n_wind": 4743,
-    "hs_err": 0.727,
-    "hs_ratio": 1.227,
-    "ws_err": 7.3,
+    "n": 3510,
+    "n_wind": 4770,
+    "hs_err": 0.73,
+    "hs_ratio": 1.222,
+    "ws_err": 7.4,
     "wd_err": 70,
-    "wind_ok": 0.433
+    "wind_ok": 0.434
    }
   },
   "EWAM": {
    "1-2": {
-    "n": 427,
-    "n_wind": 663,
-    "hs_err": 0.166,
-    "hs_ratio": 0.962,
+    "n": 430,
+    "n_wind": 666,
+    "hs_err": 0.168,
+    "hs_ratio": 0.959,
     "ws_err": 3.6,
     "wd_err": 14,
     "wind_ok": 0.805
    },
    "2-4": {
-    "n": 566,
-    "n_wind": 1171,
-    "hs_err": 0.2,
-    "hs_ratio": 0.965,
+    "n": 571,
+    "n_wind": 1177,
+    "hs_err": 0.202,
+    "hs_ratio": 0.958,
     "ws_err": 5.0,
     "wd_err": 19,
-    "wind_ok": 0.682
+    "wind_ok": 0.684
    },
    "0-1": {
-    "n": 132,
-    "n_wind": 191,
+    "n": 133,
+    "n_wind": 192,
     "hs_err": 0.142,
     "hs_ratio": 0.976,
     "ws_err": 3.6,
     "wd_err": 14,
-    "wind_ok": 0.848
+    "wind_ok": 0.849
    },
    "4-7": {
     "n": 0,
-    "n_wind": 1533,
+    "n_wind": 1542,
     "hs_err": null,
     "hs_ratio": null,
-    "ws_err": 6.3,
+    "ws_err": 6.4,
     "wd_err": 32,
-    "wind_ok": 0.508
+    "wind_ok": 0.506
    },
    "7+": {
     "n": 0,
-    "n_wind": 288,
+    "n_wind": 290,
     "hs_err": null,
     "hs_ratio": null,
     "ws_err": 6.9,
     "wd_err": 45,
-    "wind_ok": 0.438
+    "wind_ok": 0.434
    }
   }
  },
@@ -162,13 +162,13 @@
   },
   "1-2": {
    "ECMWF": 1.03,
-   "GFS": 0.95,
+   "GFS": 0.94,
    "EWAM": 1.03
   },
   "2-4": {
    "ECMWF": 0.97,
    "GFS": 1.05,
-   "EWAM": 0.99
+   "EWAM": 0.98
   },
   "4-7": {
    "ECMWF": 1.08,

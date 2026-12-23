@@ -34,9 +34,9 @@
    "region_name": "Vendée (Bud Bud)",
    "country": "FR",
    "mode": "trip",
-   "start": "2026-12-22",
+   "start": "2026-12-24",
    "end": "2026-12-26",
-   "days": 5,
+   "days": 3,
    "lead_days": 5,
    "tier": "waarschijnlijk",
    "models_agree_days": 3,
@@ -47,8 +47,6 @@
     "La Sauzaie"
    ],
    "dates": [
-    "2026-12-22",
-    "2026-12-23",
     "2026-12-24",
     "2026-12-25",
     "2026-12-26"
@@ -64,8 +62,8 @@
    "country": "PT",
    "mode": "trip",
    "start": "2026-12-24",
-   "end": "2026-12-26",
-   "days": 3,
+   "end": "2026-12-27",
+   "days": 4,
    "lead_days": 5,
    "tier": "waarschijnlijk",
    "models_agree_days": 2,
@@ -78,7 +76,8 @@
    "dates": [
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
    ],
    "qualifies": true,
    "below_threshold": [],
