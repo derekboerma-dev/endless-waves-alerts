@@ -62,8 +62,8 @@
    "country": "PT",
    "mode": "trip",
    "start": "2026-12-24",
-   "end": "2026-12-27",
-   "days": 4,
+   "end": "2026-12-26",
+   "days": 3,
    "lead_days": 5,
    "tier": "waarschijnlijk",
    "models_agree_days": 2,
@@ -76,8 +76,7 @@
    "dates": [
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26",
-    "2026-12-27"
+    "2026-12-26"
    ],
    "qualifies": true,
    "below_threshold": [],

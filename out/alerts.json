@@ -1,11 +1,36 @@
 {
  "generated": "2026-12-23",
- "fetched_at": "2026-12-23T06:14+00:00",
+ "fetched_at": "2026-12-23T13:14+00:00",
  "notify": false,
  "new": [],
  "upgraded": [],
  "cancelled": [],
  "all_runs": [
+  {
+   "region": "wijkaanzee",
+   "region_name": "Wijk aan Zee & Zandvoort",
+   "country": "NL",
+   "mode": "home",
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "days": 1,
+   "lead_days": 15,
+   "tier": "kans",
+   "models_agree_days": 0,
+   "strict_days": 1,
+   "powerful_days": 0,
+   "spots": [
+    "Wijk aan Zee",
+    "Zandvoort"
+   ],
+   "dates": [
+    "2027-01-07"
+   ],
+   "qualifies": false,
+   "below_threshold": [
+    "begint over 15 dagen (thuisspot: max 3)"
+   ]
+  },
   {
    "region": "vendee",
    "region_name": "Vendée (Bud Bud)",
@@ -66,7 +91,7 @@
    "lead_days": 0,
    "tier": "bevestigd",
    "models_agree_days": 3,
-   "strict_days": 3,
+   "strict_days": 2,
    "powerful_days": 4,
    "spots": [
     "Cap Ferret",
@@ -93,7 +118,7 @@
    "tier": "waarschijnlijk",
    "models_agree_days": 1,
    "strict_days": 0,
-   "powerful_days": 1,
+   "powerful_days": 2,
    "spots": [
     "Cap Ferret",
     "Le Truc Vert"
@@ -146,7 +171,7 @@
    "lead_days": 5,
    "tier": "waarschijnlijk",
    "models_agree_days": 2,
-   "strict_days": 0,
+   "strict_days": 1,
    "powerful_days": 2,
    "spots": [
     "La Gravière (Hossegor)",
@@ -162,43 +187,17 @@
    "below_threshold": []
   },
   {
-   "region": "peniche",
-   "region_name": "Peniche",
-   "country": "PT",
-   "mode": "trip",
-   "start": "2026-12-28",
-   "end": "2026-12-30",
-   "days": 3,
-   "lead_days": 5,
-   "tier": "waarschijnlijk",
-   "models_agree_days": 1,
-   "strict_days": 0,
-   "powerful_days": 1,
-   "spots": [
-    "Lagide"
-   ],
-   "dates": [
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30"
-   ],
-   "qualifies": false,
-   "below_threshold": [
-    "modellen eens op 1 van minimaal 2 dagen"
-   ]
-  },
-  {
    "region": "sagres",
    "region_name": "Sagres",
    "country": "PT",
    "mode": "trip",
    "start": "2026-12-24",
-   "end": "2026-12-27",
-   "days": 4,
+   "end": "2026-12-26",
+   "days": 3,
    "lead_days": 1,
    "tier": "bevestigd",
    "models_agree_days": 3,
-   "strict_days": 2,
+   "strict_days": 3,
    "powerful_days": 2,
    "spots": [
     "Beliche",
@@ -207,8 +206,7 @@
    "dates": [
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26",
-    "2026-12-27"
+    "2026-12-26"
    ],
    "qualifies": true,
    "below_threshold": []
