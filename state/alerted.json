@@ -6,8 +6,8 @@
    "country": "FR",
    "mode": "trip",
    "start": "2026-12-24",
-   "end": "2026-12-30",
-   "days": 7,
+   "end": "2026-12-31",
+   "days": 8,
    "lead_days": 6,
    "tier": "waarschijnlijk",
    "models_agree_days": 1,
@@ -25,7 +25,8 @@
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "qualifies": true,
    "below_threshold": [],
@@ -65,8 +66,8 @@
    "country": "PT",
    "mode": "trip",
    "start": "2026-12-24",
-   "end": "2026-12-26",
-   "days": 3,
+   "end": "2026-12-27",
+   "days": 4,
    "lead_days": 5,
    "tier": "waarschijnlijk",
    "models_agree_days": 2,
@@ -79,7 +80,8 @@
    "dates": [
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
    ],
    "qualifies": true,
    "below_threshold": [],
