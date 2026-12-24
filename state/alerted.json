@@ -6,8 +6,8 @@
    "country": "FR",
    "mode": "trip",
    "start": "2026-12-24",
-   "end": "2026-12-31",
-   "days": 8,
+   "end": "2026-12-26",
+   "days": 3,
    "lead_days": 6,
    "tier": "waarschijnlijk",
    "models_agree_days": 1,
@@ -21,12 +21,7 @@
    "dates": [
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31"
+    "2026-12-26"
    ],
    "qualifies": true,
    "below_threshold": [],
@@ -66,8 +61,8 @@
    "country": "PT",
    "mode": "trip",
    "start": "2026-12-24",
-   "end": "2026-12-27",
-   "days": 4,
+   "end": "2026-12-26",
+   "days": 3,
    "lead_days": 5,
    "tier": "waarschijnlijk",
    "models_agree_days": 2,
@@ -80,8 +75,7 @@
    "dates": [
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26",
-    "2026-12-27"
+    "2026-12-26"
    ],
    "qualifies": true,
    "below_threshold": [],
@@ -142,6 +136,32 @@
    "below_threshold": [],
    "first_alert": "2026-12-23",
    "last_tier": "bevestigd"
+  },
+  {
+   "region": "vendee",
+   "region_name": "Vendée (Bud Bud)",
+   "country": "FR",
+   "mode": "trip",
+   "start": "2026-12-28",
+   "end": "2026-12-29",
+   "days": 2,
+   "lead_days": 4,
+   "tier": "waarschijnlijk",
+   "models_agree_days": 0,
+   "strict_days": 0,
+   "powerful_days": 1,
+   "spots": [
+    "Bud Bud",
+    "La Sauzaie"
+   ],
+   "dates": [
+    "2026-12-28",
+    "2026-12-29"
+   ],
+   "qualifies": true,
+   "below_threshold": [],
+   "first_alert": "2026-12-24",
+   "last_tier": "waarschijnlijk"
   }
  ]
 }

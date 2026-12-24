@@ -1,8 +1,33 @@
 {
  "generated": "2026-12-24",
- "fetched_at": "2026-12-24T13:14+00:00",
- "notify": false,
- "new": [],
+ "fetched_at": "2026-12-24T21:58+00:00",
+ "notify": true,
+ "new": [
+  {
+   "region": "vendee",
+   "region_name": "Vendée (Bud Bud)",
+   "country": "FR",
+   "mode": "trip",
+   "start": "2026-12-28",
+   "end": "2026-12-29",
+   "days": 2,
+   "lead_days": 4,
+   "tier": "waarschijnlijk",
+   "models_agree_days": 0,
+   "strict_days": 0,
+   "powerful_days": 1,
+   "spots": [
+    "Bud Bud",
+    "La Sauzaie"
+   ],
+   "dates": [
+    "2026-12-28",
+    "2026-12-29"
+   ],
+   "qualifies": true,
+   "below_threshold": []
+  }
+ ],
  "upgraded": [],
  "cancelled": [],
  "all_runs": [
@@ -32,32 +57,28 @@
    "below_threshold": []
   },
   {
-   "region": "capferret",
-   "region_name": "Cap Ferret",
+   "region": "vendee",
+   "region_name": "Vendée (Bud Bud)",
    "country": "FR",
    "mode": "trip",
    "start": "2026-12-28",
-   "end": "2026-12-31",
-   "days": 4,
+   "end": "2026-12-29",
+   "days": 2,
    "lead_days": 4,
    "tier": "waarschijnlijk",
    "models_agree_days": 0,
    "strict_days": 0,
-   "powerful_days": 2,
+   "powerful_days": 1,
    "spots": [
-    "Cap Ferret",
-    "Le Truc Vert"
+    "Bud Bud",
+    "La Sauzaie"
    ],
    "dates": [
     "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31"
+    "2026-12-29"
    ],
-   "qualifies": false,
-   "below_threshold": [
-    "0 strenge dagen (minimaal 1)"
-   ]
+   "qualifies": true,
+   "below_threshold": []
   },
   {
    "region": "biarritz",
@@ -65,13 +86,13 @@
    "country": "FR",
    "mode": "trip",
    "start": "2026-12-24",
-   "end": "2026-12-31",
-   "days": 8,
+   "end": "2026-12-26",
+   "days": 3,
    "lead_days": 0,
    "tier": "bevestigd",
-   "models_agree_days": 6,
-   "strict_days": 5,
-   "powerful_days": 7,
+   "models_agree_days": 3,
+   "strict_days": 3,
+   "powerful_days": 3,
    "spots": [
     "La Gravière (Hossegor)",
     "Lafitenia",
@@ -80,12 +101,33 @@
    "dates": [
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26",
-    "2026-12-27",
+    "2026-12-26"
+   ],
+   "qualifies": true,
+   "below_threshold": []
+  },
+  {
+   "region": "biarritz",
+   "region_name": "Zuidwest-Frankrijk (Hossegor – Guéthary)",
+   "country": "FR",
+   "mode": "trip",
+   "start": "2026-12-28",
+   "end": "2026-12-30",
+   "days": 3,
+   "lead_days": 4,
+   "tier": "waarschijnlijk",
+   "models_agree_days": 1,
+   "strict_days": 2,
+   "powerful_days": 3,
+   "spots": [
+    "La Gravière (Hossegor)",
+    "Lafitenia",
+    "Les Cavaliers (Anglet)"
+   ],
+   "dates": [
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30",
-    "2026-12-31"
+    "2026-12-30"
    ],
    "qualifies": true,
    "below_threshold": []
@@ -121,8 +163,8 @@
    "country": "PT",
    "mode": "trip",
    "start": "2026-12-24",
-   "end": "2026-12-27",
-   "days": 4,
+   "end": "2026-12-26",
+   "days": 3,
    "lead_days": 0,
    "tier": "bevestigd",
    "models_agree_days": 2,
@@ -135,8 +177,7 @@
    "dates": [
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26",
-    "2026-12-27"
+    "2026-12-26"
    ],
    "qualifies": true,
    "below_threshold": []
