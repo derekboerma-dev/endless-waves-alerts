@@ -1,8 +1,9 @@
 {
- "generated": "2026-12-24",
- "fetched_at": "2026-12-24T21:58+00:00",
+ "generated": "2026-12-25",
+ "fetched_at": "2026-12-25T06:14+00:00",
  "notify": true,
- "new": [
+ "new": [],
+ "upgraded": [
   {
    "region": "vendee",
    "region_name": "Vendée (Bud Bud)",
@@ -11,8 +12,8 @@
    "start": "2026-12-28",
    "end": "2026-12-29",
    "days": 2,
-   "lead_days": 4,
-   "tier": "waarschijnlijk",
+   "lead_days": 3,
+   "tier": "bevestigd",
    "models_agree_days": 0,
    "strict_days": 0,
    "powerful_days": 1,
@@ -25,10 +26,10 @@
     "2026-12-29"
    ],
    "qualifies": true,
-   "below_threshold": []
+   "below_threshold": [],
+   "previous_tier": "waarschijnlijk"
   }
  ],
- "upgraded": [],
  "cancelled": [],
  "all_runs": [
   {
@@ -36,20 +37,19 @@
    "region_name": "Vendée (Bud Bud)",
    "country": "FR",
    "mode": "trip",
-   "start": "2026-12-24",
+   "start": "2026-12-25",
    "end": "2026-12-26",
-   "days": 3,
+   "days": 2,
    "lead_days": 0,
    "tier": "bevestigd",
-   "models_agree_days": 3,
+   "models_agree_days": 2,
    "strict_days": 1,
-   "powerful_days": 3,
+   "powerful_days": 2,
    "spots": [
     "Bud Bud",
     "La Sauzaie"
    ],
    "dates": [
-    "2026-12-24",
     "2026-12-25",
     "2026-12-26"
    ],
@@ -64,8 +64,8 @@
    "start": "2026-12-28",
    "end": "2026-12-29",
    "days": 2,
-   "lead_days": 4,
-   "tier": "waarschijnlijk",
+   "lead_days": 3,
+   "tier": "bevestigd",
    "models_agree_days": 0,
    "strict_days": 0,
    "powerful_days": 1,
@@ -85,46 +85,23 @@
    "region_name": "Zuidwest-Frankrijk (Hossegor – Guéthary)",
    "country": "FR",
    "mode": "trip",
-   "start": "2026-12-24",
-   "end": "2026-12-26",
-   "days": 3,
+   "start": "2026-12-25",
+   "end": "2026-12-30",
+   "days": 6,
    "lead_days": 0,
    "tier": "bevestigd",
-   "models_agree_days": 3,
-   "strict_days": 3,
-   "powerful_days": 3,
-   "spots": [
-    "La Gravière (Hossegor)",
-    "Lafitenia",
-    "Les Cavaliers (Anglet)"
-   ],
-   "dates": [
-    "2026-12-24",
-    "2026-12-25",
-    "2026-12-26"
-   ],
-   "qualifies": true,
-   "below_threshold": []
-  },
-  {
-   "region": "biarritz",
-   "region_name": "Zuidwest-Frankrijk (Hossegor – Guéthary)",
-   "country": "FR",
-   "mode": "trip",
-   "start": "2026-12-28",
-   "end": "2026-12-30",
-   "days": 3,
-   "lead_days": 4,
-   "tier": "waarschijnlijk",
-   "models_agree_days": 1,
+   "models_agree_days": 4,
    "strict_days": 2,
-   "powerful_days": 3,
+   "powerful_days": 6,
    "spots": [
     "La Gravière (Hossegor)",
     "Lafitenia",
     "Les Cavaliers (Anglet)"
    ],
    "dates": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
     "2026-12-28",
     "2026-12-29",
     "2026-12-30"
@@ -137,50 +114,26 @@
    "region_name": "Peniche",
    "country": "PT",
    "mode": "trip",
-   "start": "2026-12-24",
-   "end": "2026-12-26",
+   "start": "2026-12-28",
+   "end": "2026-12-30",
    "days": 3,
-   "lead_days": 0,
+   "lead_days": 3,
    "tier": "bevestigd",
-   "models_agree_days": 2,
-   "strict_days": 3,
-   "powerful_days": 2,
+   "models_agree_days": 1,
+   "strict_days": 1,
+   "powerful_days": 1,
    "spots": [
-    "Lagide",
-    "Supertubos"
+    "Lagide"
    ],
    "dates": [
-    "2026-12-24",
-    "2026-12-25",
-    "2026-12-26"
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
    ],
-   "qualifies": true,
-   "below_threshold": []
-  },
-  {
-   "region": "sagres",
-   "region_name": "Sagres",
-   "country": "PT",
-   "mode": "trip",
-   "start": "2026-12-24",
-   "end": "2026-12-26",
-   "days": 3,
-   "lead_days": 0,
-   "tier": "bevestigd",
-   "models_agree_days": 2,
-   "strict_days": 3,
-   "powerful_days": 2,
-   "spots": [
-    "Beliche",
-    "Tonel"
-   ],
-   "dates": [
-    "2026-12-24",
-    "2026-12-25",
-    "2026-12-26"
-   ],
-   "qualifies": true,
-   "below_threshold": []
+   "qualifies": false,
+   "below_threshold": [
+    "modellen eens op 1 van minimaal 2 dagen"
+   ]
   }
  ],
  "problems": []
