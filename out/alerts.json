@@ -1,35 +1,9 @@
 {
  "generated": "2026-12-25",
- "fetched_at": "2026-12-25T06:14+00:00",
- "notify": true,
+ "fetched_at": "2026-12-25T13:14+00:00",
+ "notify": false,
  "new": [],
- "upgraded": [
-  {
-   "region": "vendee",
-   "region_name": "Vendée (Bud Bud)",
-   "country": "FR",
-   "mode": "trip",
-   "start": "2026-12-28",
-   "end": "2026-12-29",
-   "days": 2,
-   "lead_days": 3,
-   "tier": "bevestigd",
-   "models_agree_days": 0,
-   "strict_days": 0,
-   "powerful_days": 1,
-   "spots": [
-    "Bud Bud",
-    "La Sauzaie"
-   ],
-   "dates": [
-    "2026-12-28",
-    "2026-12-29"
-   ],
-   "qualifies": true,
-   "below_threshold": [],
-   "previous_tier": "waarschijnlijk"
-  }
- ],
+ "upgraded": [],
  "cancelled": [],
  "all_runs": [
   {
@@ -43,8 +17,8 @@
    "lead_days": 0,
    "tier": "bevestigd",
    "models_agree_days": 2,
-   "strict_days": 1,
-   "powerful_days": 2,
+   "strict_days": 0,
+   "powerful_days": 1,
    "spots": [
     "Bud Bud",
     "La Sauzaie"
@@ -91,7 +65,7 @@
    "lead_days": 0,
    "tier": "bevestigd",
    "models_agree_days": 4,
-   "strict_days": 2,
+   "strict_days": 3,
    "powerful_days": 6,
    "spots": [
     "La Gravière (Hossegor)",
@@ -119,7 +93,7 @@
    "days": 3,
    "lead_days": 3,
    "tier": "bevestigd",
-   "models_agree_days": 1,
+   "models_agree_days": 0,
    "strict_days": 1,
    "powerful_days": 1,
    "spots": [
@@ -132,7 +106,7 @@
    ],
    "qualifies": false,
    "below_threshold": [
-    "modellen eens op 1 van minimaal 2 dagen"
+    "modellen eens op 0 van minimaal 2 dagen"
    ]
   }
  ],
