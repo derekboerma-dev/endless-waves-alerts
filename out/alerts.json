@@ -1,10 +1,8 @@
 {
  "generated": "2026-12-26",
- "fetched_at": "2026-12-26T06:14+00:00",
+ "fetched_at": "2026-12-26T13:14+00:00",
  "notify": true,
- "new": [],
- "upgraded": [],
- "cancelled": [
+ "new": [
   {
    "region": "vendee",
    "region_name": "Vendée (Bud Bud)",
@@ -13,11 +11,11 @@
    "start": "2026-12-28",
    "end": "2026-12-29",
    "days": 2,
-   "lead_days": 4,
-   "tier": "waarschijnlijk",
+   "lead_days": 2,
+   "tier": "bevestigd",
    "models_agree_days": 0,
-   "strict_days": 0,
-   "powerful_days": 1,
+   "strict_days": 1,
+   "powerful_days": 2,
    "spots": [
     "Bud Bud",
     "La Sauzaie"
@@ -27,36 +25,61 @@
     "2026-12-29"
    ],
    "qualifies": true,
-   "below_threshold": [],
-   "first_alert": "2026-12-24",
-   "last_tier": "bevestigd",
-   "cancelled": "2026-12-26"
+   "below_threshold": []
   }
  ],
+ "upgraded": [],
+ "cancelled": [],
  "all_runs": [
   {
-   "region": "wijkaanzee",
-   "region_name": "Wijk aan Zee & Zandvoort",
-   "country": "NL",
-   "mode": "home",
-   "start": "2027-01-08",
-   "end": "2027-01-08",
-   "days": 1,
-   "lead_days": 13,
+   "region": "vendee",
+   "region_name": "Vendée (Bud Bud)",
+   "country": "FR",
+   "mode": "trip",
+   "start": "2026-12-28",
+   "end": "2026-12-29",
+   "days": 2,
+   "lead_days": 2,
+   "tier": "bevestigd",
+   "models_agree_days": 0,
+   "strict_days": 1,
+   "powerful_days": 2,
+   "spots": [
+    "Bud Bud",
+    "La Sauzaie"
+   ],
+   "dates": [
+    "2026-12-28",
+    "2026-12-29"
+   ],
+   "qualifies": true,
+   "below_threshold": []
+  },
+  {
+   "region": "capferret",
+   "region_name": "Cap Ferret",
+   "country": "FR",
+   "mode": "trip",
+   "start": "2027-01-07",
+   "end": "2027-01-09",
+   "days": 3,
+   "lead_days": 12,
    "tier": "kans",
-   "models_agree_days": 1,
+   "models_agree_days": 3,
    "strict_days": 0,
    "powerful_days": 0,
    "spots": [
-    "Wijk aan Zee",
-    "Zandvoort"
+    "Cap Ferret",
+    "Le Truc Vert"
    ],
    "dates": [
-    "2027-01-08"
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09"
    ],
    "qualifies": false,
    "below_threshold": [
-    "begint over 13 dagen (thuisspot: max 3)"
+    "0 strenge dagen (minimaal 1)"
    ]
   },
   {
@@ -69,9 +92,9 @@
    "days": 3,
    "lead_days": 2,
    "tier": "bevestigd",
-   "models_agree_days": 1,
+   "models_agree_days": 2,
    "strict_days": 1,
-   "powerful_days": 2,
+   "powerful_days": 3,
    "spots": [
     "La Gravière (Hossegor)",
     "Lafitenia",
@@ -84,32 +107,6 @@
    ],
    "qualifies": true,
    "below_threshold": []
-  },
-  {
-   "region": "peniche",
-   "region_name": "Peniche",
-   "country": "PT",
-   "mode": "trip",
-   "start": "2026-12-28",
-   "end": "2026-12-30",
-   "days": 3,
-   "lead_days": 2,
-   "tier": "bevestigd",
-   "models_agree_days": 0,
-   "strict_days": 1,
-   "powerful_days": 1,
-   "spots": [
-    "Lagide"
-   ],
-   "dates": [
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30"
-   ],
-   "qualifies": false,
-   "below_threshold": [
-    "modellen eens op 0 van minimaal 2 dagen"
-   ]
   }
  ],
  "problems": []
