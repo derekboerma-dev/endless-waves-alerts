@@ -1,28 +1,29 @@
 {
  "generated": "2026-12-26",
- "fetched_at": "2026-12-26T13:14+00:00",
+ "fetched_at": "2026-12-26T20:51+00:00",
  "notify": true,
  "new": [
   {
-   "region": "vendee",
-   "region_name": "Vendée (Bud Bud)",
+   "region": "capferret",
+   "region_name": "Cap Ferret",
    "country": "FR",
    "mode": "trip",
    "start": "2026-12-28",
-   "end": "2026-12-29",
-   "days": 2,
+   "end": "2026-12-30",
+   "days": 3,
    "lead_days": 2,
    "tier": "bevestigd",
-   "models_agree_days": 0,
+   "models_agree_days": 2,
    "strict_days": 1,
    "powerful_days": 2,
    "spots": [
-    "Bud Bud",
-    "La Sauzaie"
+    "Cap Ferret",
+    "Le Truc Vert"
    ],
    "dates": [
     "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
    ],
    "qualifies": true,
    "below_threshold": []
@@ -32,6 +33,30 @@
  "cancelled": [],
  "all_runs": [
   {
+   "region": "wijkaanzee",
+   "region_name": "Wijk aan Zee & Zandvoort",
+   "country": "NL",
+   "mode": "home",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "days": 1,
+   "lead_days": 7,
+   "tier": "waarschijnlijk",
+   "models_agree_days": 0,
+   "strict_days": 0,
+   "powerful_days": 0,
+   "spots": [
+    "Wijk aan Zee"
+   ],
+   "dates": [
+    "2027-01-02"
+   ],
+   "qualifies": false,
+   "below_threshold": [
+    "begint over 7 dagen (thuisspot: max 3)"
+   ]
+  },
+  {
    "region": "vendee",
    "region_name": "Vendée (Bud Bud)",
    "country": "FR",
@@ -41,7 +66,7 @@
    "days": 2,
    "lead_days": 2,
    "tier": "bevestigd",
-   "models_agree_days": 0,
+   "models_agree_days": 1,
    "strict_days": 1,
    "powerful_days": 2,
    "spots": [
@@ -60,27 +85,25 @@
    "region_name": "Cap Ferret",
    "country": "FR",
    "mode": "trip",
-   "start": "2027-01-07",
-   "end": "2027-01-09",
+   "start": "2026-12-28",
+   "end": "2026-12-30",
    "days": 3,
-   "lead_days": 12,
-   "tier": "kans",
-   "models_agree_days": 3,
-   "strict_days": 0,
-   "powerful_days": 0,
+   "lead_days": 2,
+   "tier": "bevestigd",
+   "models_agree_days": 2,
+   "strict_days": 1,
+   "powerful_days": 2,
    "spots": [
     "Cap Ferret",
     "Le Truc Vert"
    ],
    "dates": [
-    "2027-01-07",
-    "2027-01-08",
-    "2027-01-09"
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
    ],
-   "qualifies": false,
-   "below_threshold": [
-    "0 strenge dagen (minimaal 1)"
-   ]
+   "qualifies": true,
+   "below_threshold": []
   },
   {
    "region": "biarritz",
@@ -92,7 +115,7 @@
    "days": 3,
    "lead_days": 2,
    "tier": "bevestigd",
-   "models_agree_days": 2,
+   "models_agree_days": 3,
    "strict_days": 1,
    "powerful_days": 3,
    "spots": [
