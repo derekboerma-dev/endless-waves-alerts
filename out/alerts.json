@@ -1,8 +1,35 @@
 {
  "generated": "2026-12-30",
- "fetched_at": "2026-12-30T13:14+00:00",
+ "fetched_at": "2026-12-30T21:20+00:00",
  "notify": true,
- "new": [],
+ "new": [
+  {
+   "region": "biarritz",
+   "region_name": "Zuidwest-Frankrijk (Hossegor – Guéthary)",
+   "country": "FR",
+   "mode": "trip",
+   "start": "2027-01-09",
+   "end": "2027-01-11",
+   "days": 3,
+   "lead_days": 10,
+   "tier": "kans",
+   "models_agree_days": 3,
+   "strict_days": 1,
+   "powerful_days": 1,
+   "spots": [
+    "La Gravière (Hossegor)",
+    "Lafitenia",
+    "Les Cavaliers (Anglet)"
+   ],
+   "dates": [
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-11"
+   ],
+   "qualifies": true,
+   "below_threshold": []
+  }
+ ],
  "upgraded": [],
  "cancelled": [
   {
@@ -10,27 +37,25 @@
    "region_name": "Vendée (Bud Bud)",
    "country": "FR",
    "mode": "trip",
-   "start": "2027-01-08",
-   "end": "2027-01-10",
-   "days": 3,
-   "lead_days": 9,
-   "tier": "kans",
-   "models_agree_days": 3,
-   "strict_days": 1,
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "days": 2,
+   "lead_days": 3,
+   "tier": "bevestigd",
+   "models_agree_days": 0,
+   "strict_days": 0,
    "powerful_days": 0,
    "spots": [
-    "Bud Bud",
-    "La Sauzaie"
+    "Bud Bud"
    ],
    "dates": [
-    "2027-01-08",
-    "2027-01-09",
-    "2027-01-10"
+    "2027-01-02",
+    "2027-01-03"
    ],
    "qualifies": true,
    "below_threshold": [],
    "first_alert": "2026-12-30",
-   "last_tier": "kans",
+   "last_tier": "bevestigd",
    "cancelled": "2026-12-30"
   }
  ],
@@ -41,11 +66,11 @@
    "country": "NL",
    "mode": "home",
    "start": "2027-01-01",
-   "end": "2027-01-01",
-   "days": 1,
+   "end": "2027-01-02",
+   "days": 2,
    "lead_days": 2,
    "tier": "bevestigd",
-   "models_agree_days": 1,
+   "models_agree_days": 0,
    "strict_days": 0,
    "powerful_days": 0,
    "spots": [
@@ -53,7 +78,8 @@
     "Zandvoort"
    ],
    "dates": [
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
    ],
    "qualifies": true,
    "below_threshold": []
@@ -83,25 +109,51 @@
    ]
   },
   {
-   "region": "vendee",
-   "region_name": "Vendée (Bud Bud)",
-   "country": "FR",
-   "mode": "trip",
-   "start": "2027-01-02",
-   "end": "2027-01-03",
-   "days": 2,
-   "lead_days": 3,
-   "tier": "bevestigd",
-   "models_agree_days": 0,
+   "region": "wijkaanzee",
+   "region_name": "Wijk aan Zee & Zandvoort",
+   "country": "NL",
+   "mode": "home",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "days": 1,
+   "lead_days": 7,
+   "tier": "waarschijnlijk",
+   "models_agree_days": 1,
    "strict_days": 0,
-   "powerful_days": 1,
+   "powerful_days": 0,
    "spots": [
-    "Bud Bud",
-    "La Sauzaie"
+    "Wijk aan Zee"
    ],
    "dates": [
-    "2027-01-02",
-    "2027-01-03"
+    "2027-01-06"
+   ],
+   "qualifies": false,
+   "below_threshold": [
+    "begint over 7 dagen (thuisspot: max 3)"
+   ]
+  },
+  {
+   "region": "biarritz",
+   "region_name": "Zuidwest-Frankrijk (Hossegor – Guéthary)",
+   "country": "FR",
+   "mode": "trip",
+   "start": "2027-01-09",
+   "end": "2027-01-11",
+   "days": 3,
+   "lead_days": 10,
+   "tier": "kans",
+   "models_agree_days": 3,
+   "strict_days": 1,
+   "powerful_days": 1,
+   "spots": [
+    "La Gravière (Hossegor)",
+    "Lafitenia",
+    "Les Cavaliers (Anglet)"
+   ],
+   "dates": [
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-11"
    ],
    "qualifies": true,
    "below_threshold": []
