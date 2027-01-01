@@ -1,5 +1,3 @@
-Surf: 3 meldingen – Vendée, Wijk aan Zee & Zandvoort, Zuidwest-Frankrijk
-+ Wijk aan Zee & Zandvoort: vr 1 jan – vr 1 jan (1 d, bevestigd, over 0 d)
-+ Vendée (Bud Bud): za 2 jan – zo 3 jan (2 d, bevestigd, over 1 d)
-+ Zuidwest-Frankrijk (Hossegor – Guéthary): wo 6 jan – vr 8 jan (3 d, waarschijnlijk, over 5 d)
-× vervallen: Vendée (Bud Bud) zo 10 jan
+Surf: 2 meldingen – Wijk aan Zee & Zandvoort, Zuidwest-Frankrijk
++ Wijk aan Zee & Zandvoort: ma 4 jan – ma 4 jan (1 d, bevestigd, over 3 d)
+↑ Zuidwest-Frankrijk (Hossegor – Guéthary): ma 4 jan – vr 8 jan (5 d, bevestigd, over 3 d) (was waarschijnlijk)
