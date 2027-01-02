@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-01T13:20+00:00",
+ "updated": "2027-01-02T06:23+00:00",
  "spot": "Wijk aan Zee",
- "obs_hours": 1342,
+ "obs_hours": 1359,
  "obs_from": "2026-11-06T17:00",
- "runs": 54,
+ "runs": 55,
  "buckets": [
   "0-1",
   "1-2",
@@ -14,151 +14,151 @@
  "models": {
   "ECMWF": {
    "0-1": {
-    "n": 175,
-    "n_wind": 222,
-    "hs_err": 0.112,
-    "hs_ratio": 0.952,
-    "ws_err": 3.6,
+    "n": 179,
+    "n_wind": 229,
+    "hs_err": 0.126,
+    "hs_ratio": 0.951,
+    "ws_err": 3.7,
     "wd_err": 13,
-    "wind_ok": 0.86
+    "wind_ok": 0.865
    },
    "1-2": {
-    "n": 659,
-    "n_wind": 833,
-    "hs_err": 0.163,
-    "hs_ratio": 0.926,
+    "n": 665,
+    "n_wind": 842,
+    "hs_err": 0.165,
+    "hs_ratio": 0.925,
     "ws_err": 3.8,
     "wd_err": 13,
-    "wind_ok": 0.842
+    "wind_ok": 0.843
    },
    "2-4": {
-    "n": 1317,
-    "n_wind": 1618,
-    "hs_err": 0.197,
+    "n": 1329,
+    "n_wind": 1636,
+    "hs_err": 0.2,
     "hs_ratio": 0.922,
     "ws_err": 5.4,
     "wd_err": 17,
-    "wind_ok": 0.738
+    "wind_ok": 0.739
    },
    "4-7": {
-    "n": 1878,
-    "n_wind": 2326,
+    "n": 1896,
+    "n_wind": 2353,
     "hs_err": 0.325,
-    "hs_ratio": 0.943,
+    "hs_ratio": 0.94,
     "ws_err": 6.9,
     "wd_err": 33,
-    "wind_ok": 0.629
+    "wind_ok": 0.626
    },
    "7+": {
-    "n": 4444,
-    "n_wind": 5616,
-    "hs_err": 0.593,
-    "hs_ratio": 0.933,
+    "n": 4494,
+    "n_wind": 5690,
+    "hs_err": 0.599,
+    "hs_ratio": 0.926,
     "ws_err": 7.7,
-    "wd_err": 63,
-    "wind_ok": 0.42
+    "wd_err": 64,
+    "wind_ok": 0.418
    }
   },
   "GFS": {
    "0-1": {
-    "n": 175,
-    "n_wind": 222,
-    "hs_err": 0.139,
-    "hs_ratio": 0.984,
-    "ws_err": 3.6,
+    "n": 179,
+    "n_wind": 229,
+    "hs_err": 0.149,
+    "hs_ratio": 0.983,
+    "ws_err": 3.7,
     "wd_err": 13,
-    "wind_ok": 0.86
+    "wind_ok": 0.865
    },
    "1-2": {
-    "n": 659,
-    "n_wind": 833,
-    "hs_err": 0.188,
+    "n": 665,
+    "n_wind": 842,
+    "hs_err": 0.19,
     "hs_ratio": 0.951,
     "ws_err": 3.8,
     "wd_err": 13,
-    "wind_ok": 0.842
+    "wind_ok": 0.843
    },
    "2-4": {
-    "n": 1317,
-    "n_wind": 1618,
-    "hs_err": 0.224,
-    "hs_ratio": 0.962,
-    "ws_err": 3.8,
+    "n": 1329,
+    "n_wind": 1636,
+    "hs_err": 0.226,
+    "hs_ratio": 0.959,
+    "ws_err": 3.9,
     "wd_err": 20,
     "wind_ok": 0.8
    },
    "4-7": {
-    "n": 1878,
-    "n_wind": 2326,
-    "hs_err": 0.42,
-    "hs_ratio": 1.031,
+    "n": 1896,
+    "n_wind": 2353,
+    "hs_err": 0.43,
+    "hs_ratio": 1.027,
     "ws_err": 5.9,
-    "wd_err": 40,
-    "wind_ok": 0.647
+    "wd_err": 41,
+    "wind_ok": 0.644
    },
    "7+": {
-    "n": 4869,
-    "n_wind": 6129,
-    "hs_err": 0.66,
-    "hs_ratio": 1.243,
+    "n": 4923,
+    "n_wind": 6210,
+    "hs_err": 0.661,
+    "hs_ratio": 1.232,
     "ws_err": 7.7,
     "wd_err": 68,
-    "wind_ok": 0.482
+    "wind_ok": 0.483
    }
   },
   "EWAM": {
    "1-2": {
-    "n": 581,
-    "n_wind": 817,
-    "hs_err": 0.157,
-    "hs_ratio": 0.952,
+    "n": 587,
+    "n_wind": 826,
+    "hs_err": 0.159,
+    "hs_ratio": 0.95,
     "ws_err": 3.8,
     "wd_err": 13,
-    "wind_ok": 0.838
+    "wind_ok": 0.84
    },
    "2-4": {
-    "n": 812,
-    "n_wind": 1479,
-    "hs_err": 0.192,
-    "hs_ratio": 0.934,
-    "ws_err": 5.5,
+    "n": 820,
+    "n_wind": 1497,
+    "hs_err": 0.196,
+    "hs_ratio": 0.931,
+    "ws_err": 5.6,
     "wd_err": 17,
     "wind_ok": 0.737
    },
    "0-1": {
-    "n": 162,
-    "n_wind": 221,
-    "hs_err": 0.137,
-    "hs_ratio": 0.947,
-    "ws_err": 3.6,
+    "n": 166,
+    "n_wind": 228,
+    "hs_err": 0.145,
+    "hs_ratio": 0.943,
+    "ws_err": 3.7,
     "wd_err": 13,
-    "wind_ok": 0.86
+    "wind_ok": 0.864
    },
    "4-7": {
     "n": 0,
-    "n_wind": 1995,
+    "n_wind": 2022,
     "hs_err": null,
     "hs_ratio": null,
-    "ws_err": 7.1,
-    "wd_err": 30,
-    "wind_ok": 0.572
+    "ws_err": 7.2,
+    "wd_err": 31,
+    "wind_ok": 0.567
    },
    "7+": {
     "n": 0,
-    "n_wind": 424,
+    "n_wind": 426,
     "hs_err": null,
     "hs_ratio": null,
     "ws_err": 8.5,
     "wd_err": 40,
-    "wind_ok": 0.512
+    "wind_ok": 0.509
    }
   }
  },
  "weights": {
   "0-1": {
-   "ECMWF": 1.05,
-   "GFS": 0.97,
-   "EWAM": 0.98
+   "ECMWF": 1.04,
+   "GFS": 0.98,
+   "EWAM": 0.99
   },
   "1-2": {
    "ECMWF": 1.02,
@@ -172,7 +172,7 @@
   },
   "4-7": {
    "ECMWF": 1.06,
-   "GFS": 0.95
+   "GFS": 0.94
   },
   "7+": {
    "ECMWF": 1.0,
